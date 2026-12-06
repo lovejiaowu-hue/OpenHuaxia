@@ -1,5 +1,5 @@
 {
-  "version": "3.0-BC.1",
+  "version": "3.0-BC.2",
   "status": "draft",
   "track": "RECONSTRUCTION",
   "level": "L1",
@@ -80,5 +80,41 @@
       }
     ],
     "licenseFile": "models/LICENSE-MAKEHUMAN-CC0.md"
+  },
+  "portraitAssetVersion": "3.0-BC.1",
+  "runtimePortraitDetail": {
+    "method": "boundary-aware blended Loop subdivision; eye recess fit; procedural microtextures",
+    "headVertices": 17063,
+    "headTriangles": 34016,
+    "stats": {
+      "dao": {
+        "vertices": 17063,
+        "triangles": 34016,
+        "eyes": [
+          {
+            "front": 0.07760566903320316,
+            "recess": 0.05233092441153493
+          },
+          {
+            "front": 0.07760566903320315,
+            "recess": 0.05233092441153493
+          }
+        ]
+      },
+      "ao": {
+        "vertices": 17063,
+        "triangles": 34016,
+        "eyes": [
+          {
+            "front": 0.06293764652980362,
+            "recess": 0.042122873086685025
+          },
+          {
+            "front": 0.06293764652980362,
+            "recess": 0.042122873086685025
+          }
+        ]
+      }
+    }
   }
 }

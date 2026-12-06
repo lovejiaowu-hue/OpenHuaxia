@@ -4,7 +4,7 @@ import { GLTFLoader } from './vendor/loaders/GLTFLoader.js';
 import { OrbitControls } from './vendor/controls/OrbitControls.js';
 const $=id=>document.getElementById(id);
 const data={
- dao:{name:'道袍',stage:'道袍 · 样衣 01',period:'明中晚期 · 男式便服参照',description:'以宽袖、右衽衣襟和长身轮廓为研究方向。衍生解剖头手网格；蓝色为设计配色。',evidence:'研究 M04 图12（O01）提供蓝色暗花纱袍与侧衩内摆线索；侧衩已实际打开，内摆和冠帽仍为简化示意，未按实物测绘。',metrics:'GLB 基础衣身 + CC0 解剖头手 · 织物精修',parts:[
+ dao:{name:'道袍',stage:'道袍 · 样衣 01',period:'明中晚期 · 男式便服参照',description:'以宽袖、右衽衣襟和长身轮廓为研究方向。衍生解剖头手网格；蓝色为设计配色。',evidence:'研究 M04 图12（O01）提供蓝色暗花纱袍与侧衩内摆线索；侧衩已实际打开，内摆和冠帽仍为简化示意，未按实物测绘。',metrics:'头部 34,016 三角面 · CC0 衍生人物 · PBR 织物',parts:[
  ['outer-robe|outer-hem','衣身','长身和下摆轮廓为当前样衣参数；侧衩及实际内摆的裁缝构造待补证。'],
  ['sleeve-','宽袖','三维袖管、袖口及简化内衬独立建模；袖宽、袖长和下垂形态待实物比例校正。'],
  ['inner-lapel|outer-lapel|closure-edge|waist-tie','领襟','右衽叠襟与系带的工程示意；护领、缘饰和系合结构待核。'],
@@ -12,7 +12,7 @@ const data={
  ['head-|neck','人物','CC0 解剖网格衍生的虚构人物，非扫描或肖像复原。'],
  ['square-cap|cap-top','冠帽','方巾式简化轮廓，非确定的配套冠帽实物复原。'],
  ['shoe-','带履','足履为中性展陈占位；完整带履组合待研究。']]},
- ao:{name:'立领袄裙',stage:'立领袄裙 · 样衣 02',period:'明中晚期 · 女式衣裙组合示意',description:'上衣与马面裙独立网格，重点观察立领、衣缘、裙门与侧褶。青绿色上衣与赭红裙为设计配色；采用衍生解剖头手网格。',evidence:'M04 图15（O03）为马面裙结构线索；O07 的女长衫提供立领相关线索，但两件实物不能证明这一整套组合。裙片、褶数、上衣及身份均待核。',metrics:'GLB 基础衣身 + CC0 解剖头手 · 织物精修',parts:[
+ ao:{name:'立领袄裙',stage:'立领袄裙 · 样衣 02',period:'明中晚期 · 女式衣裙组合示意',description:'上衣与马面裙独立网格，重点观察立领、衣缘、裙门与侧褶。青绿色上衣与赭红裙为设计配色；采用衍生解剖头手网格。',evidence:'M04 图15（O03）为马面裙结构线索；O07 的女长衫提供立领相关线索，但两件实物不能证明这一整套组合。裙片、褶数、上衣及身份均待核。',metrics:'头部 34,016 三角面 · CC0 衍生人物 · PBR 织物',parts:[
  ['outer-robe|outer-hem','袄身','中晚明立领上衣的轮廓示意，夹袄结构与衣长尚未测绘。'],
  ['stand-collar|inner-collar|right-overlap|fastener-','领襟','立领、衣襟和系合件独立建模，纽扣形态及位置待实物互证。'],
  ['sleeve-','袖型','袖管、袖口及内衬独立建模，非具体文物袖型测绘。'],
@@ -30,13 +30,14 @@ function error(msg){$('loading').hidden=false;$('loading').textContent=msg;enabl
 function init(){
  renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});
  renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;
- renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.24;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+ renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.03;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
  viewport.prepend(renderer.domElement);
  scene=new THREE.Scene();camera=new THREE.PerspectiveCamera(35,1,.05,30);
- controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,.89,0);controls.enableDamping=true;controls.dampingFactor=.085;controls.minDistance=.55;controls.maxDistance=8;controls.maxPolarAngle=Math.PI*.89;controls.minPolarAngle=Math.PI*.1;controls.autoRotateSpeed=.65;
- const hemi=new THREE.HemisphereLight(0xfff2df,0x887968,2.3);scene.add(hemi);
- const key=new THREE.DirectionalLight(0xfff4df,3.1);key.position.set(3,5,4);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.camera.left=-2;key.shadow.camera.right=2;key.shadow.camera.top=2;key.shadow.camera.bottom=-2;key.shadow.normalBias=.012;scene.add(key);
- const rim=new THREE.DirectionalLight(0xe1edff,1.7);rim.position.set(-3,2,-3);scene.add(rim);
+ controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,.89,0);controls.enableDamping=true;controls.dampingFactor=.085;controls.minDistance=.26;controls.maxDistance=8;controls.maxPolarAngle=Math.PI*.89;controls.minPolarAngle=Math.PI*.1;controls.autoRotateSpeed=.65;
+ const hemi=new THREE.HemisphereLight(0xfff5e9,0x8b8d8b,1.28);scene.add(hemi);
+ const key=new THREE.DirectionalLight(0xfff2df,2.6);key.position.set(3,5,4);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.camera.left=-2;key.shadow.camera.right=2;key.shadow.camera.top=2;key.shadow.camera.bottom=-2;key.shadow.normalBias=.003;scene.add(key);
+ const rim=new THREE.DirectionalLight(0xe1edff,1.1);rim.position.set(-3,2,-3);scene.add(rim);
+ const fill=new THREE.DirectionalLight(0xf0f4ff,.72);fill.position.set(-3,2.5,3);scene.add(fill);
  const base=new THREE.Mesh(new THREE.CylinderGeometry(.77,.82,.08,96),new THREE.MeshStandardMaterial({color:0x9c8a6b,roughness:.84}));base.position.y=-.044;base.receiveShadow=true;scene.add(base);
  const floor=new THREE.Mesh(new THREE.PlaneGeometry(20,20),new THREE.ShadowMaterial({opacity:.17}));floor.rotation.x=-Math.PI/2;floor.position.y=-.09;floor.receiveShadow=true;scene.add(floor);
  const tc=document.createElement('canvas');tc.width=tc.height=64;const ctx=tc.getContext('2d');ctx.fillStyle='#919191';ctx.fillRect(0,0,64,64);for(let i=0;i<64;i+=4){ctx.fillStyle=i%8===0?'#a4a4a4':'#787878';ctx.fillRect(i,0,1,64);ctx.fillStyle='#a0a0a0';ctx.fillRect(0,i,64,1)}const weave=new THREE.CanvasTexture(tc);weave.wrapS=weave.wrapT=THREE.RepeatWrapping;weave.repeat.set(28,28);weave.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());windowWeave=weave;
@@ -49,7 +50,7 @@ function init(){
 }
 let windowWeave;
 function matches(name,pattern){return pattern.split('|').some(x=>name.startsWith(x))}
-function place(view='front'){if(!camera)return;if(view==='face'||view==='fabric'){const y=view==='face'?1.61:.70;controls.target.set(0,y,0);camera.position.set(0,y+.02,view==='face'?.63:.96);controls.update();return}const d=baseDistance, angle=view==='side'?Math.PI/2:view==='back'?Math.PI:0;controls.target.set(0,.89,0);camera.position.set(Math.sin(angle)*d,1.06,Math.cos(angle)*d);controls.update();}
+function place(view='front'){if(!camera)return;if(view==='face'||view==='fabric'){const y=view==='face'?1.61:.70;controls.target.set(0,y,0);camera.position.set(0,y+.02,view==='face'?Math.max(.46,.24/(2*Math.tan(THREE.MathUtils.degToRad(17.5))*Math.min(1,camera.aspect))+.06):.96);controls.update();return}const d=baseDistance, angle=view==='side'?Math.PI/2:view==='back'?Math.PI:0;controls.target.set(0,.89,0);camera.position.set(Math.sin(angle)*d,1.06,Math.cos(angle)*d);controls.update();}
 function info(key){const d=data[key];$('name').textContent=d.name;$('stage-title').textContent=d.stage;$('period').textContent=d.period;$('description').textContent=d.description;$('evidence').textContent=d.evidence;$('metrics').textContent=d.metrics;$('download').href='models/'+key+'.glb';$('portrait-download').href='models/portrait-'+key+'.json';$('parts').replaceChildren();d.parts.forEach(([pattern,label])=>{const b=document.createElement('button');b.textContent=label;b.dataset.part=pattern;b.setAttribute('aria-pressed','false');b.onclick=()=>selectPart(pattern);$('parts').append(b)});$('part-note').textContent='选择部件查看结构说明。';modelButtons.forEach(b=>{const on=b.dataset.model===key;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))})}
 function selectPart(pattern){if(!current||!ready)return;selected=selected===pattern?null:pattern;const part=data[currentKey].parts.find(x=>x[0]===selected);$('part-note').textContent=part?part[2]:'选择部件查看结构说明。';document.querySelectorAll('[data-part]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.part===selected)));current.traverse(m=>{if(!m.isMesh)return;const hit=selected&&matches(m.name,selected);m.material.emissive.setHex(hit?0x624217:0x000000);m.material.emissiveIntensity=hit?.42:0})}
 function setExplode(v){exploded=v;$('explode').setAttribute('aria-pressed',String(v));if(!current)return;current.traverse(m=>{if(!m.isMesh)return;m.position.copy(m.userData.original);if(!v)return;const n=m.name;if(n.startsWith('sleeve-left'))m.position.x-=.25;else if(n.startsWith('sleeve-right'))m.position.x+=.25;else if(matches(n,'head-|hair-|square-cap|cap-top|neck'))m.position.y+=.22;else if(matches(n,'inner-|outer-lapel|closure-edge|right-overlap|stand-collar|fastener-'))m.position.z+=.16;else if(matches(n,'skirt-front-panel'))m.position.z+=.22;else if(matches(n,'skirt-back-panel'))m.position.z-=.22;else if(matches(n,'outer-robe|outer-hem')&&currentKey==='ao')m.position.y+=.10})}
