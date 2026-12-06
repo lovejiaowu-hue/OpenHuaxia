@@ -63,3 +63,7 @@ WEB-07/08 已入库并回读验证 MD5，登记 OH-ILL-009/010；累计六张独
 主理人认可 V0.6 并授权合入。[PR #2](https://github.com/lovejiaowu-hue/OpenHuaxia/pull/2) 已合并至 main（c2db34df03e41838645ce04e7975fdcd9cab3ab7），Pages 构建与部署运行 47655899567 completed/success。新增 [独立数字画卷入口](https://lovejiaowu-hue.github.io/OpenHuaxia/demos/zhengde-scroll/index.html) 及番外、数字工坊导航，保留首页和原衣冠图鉴；17个分片与原HTML Git blob SHA 一致，加载器校验原HTML SHA-256。线上实际交互尚待人工验收。
 
 V0.7 全局融合候选已归档 Drive 并回读确认5份新增文件，共42份。Chromium 8时刻两处脸部RGB差异0、61份素材哈希一致、水车函数不变、390px移动视口无横向溢出；保留 V0.6 在线基线，V0.7 待主理人体验，不视作已发布。仍保留 FICTION、draft 与许可待审校状态。详见 [专题资产索引](assets/zhengde-scroll/README.md)。
+
+## E.3 首页滚动叙事增强候选 · 2026-12-06
+
+本轮继承主理人认可的 E.2 视觉基线及已部署的 OH-DEMO-002 V0.6，不修改八张 WebP、共享 CSS/JS、其他八页或两套数字展品。新增 `docs/js/journey.js`（3559 bytes）、`docs/css/journey.css`（1245 bytes），首页仅增加链接、脚本及首尾章节 ID。顶部3px阅读进度、宽屏八章节定位、一次性0.85s图片入画（1.018→1）；窄屏隐藏章节轨、保留进度；无滚动劫持、无持续动画、尊重减少动态效果及无JS静态回退。新增文件 Git blob SHA 与本地实际测试文件逐一匹配，Node语法检查通过。Chromium 组件模拟页测试360/390/768/1024/1440宽度、进度0–100、定位、动画、无溢出、宽屏点击、减少动态效果及无JS通过；非完整官网跨端实测。候选提交 `114a16256cb97cc212fdbd65f5d13f332b919183`，[草稿 PR #3](https://github.com/lovejiaowu-hue/OpenHuaxia/pull/3)，未合入，保持线上基线。V0.7画卷候选由原专题任务继续，不在本轮擅自替换；浏览器实际效果、真机与授权/史料审校仍待验收。
