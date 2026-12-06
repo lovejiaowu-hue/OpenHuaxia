@@ -45,3 +45,7 @@ WEB-07/08 已入库并回读验证 MD5，登记 OH-ILL-009/010；累计六张独
 ## V0.2-E.1 接入 / E.2 首轮视觉精修候选 · 2026-12-06
 
 八张 WebP 已通过 GitHub 二进制接口真实提交至候选分支 `v02-e-visual-refinement`，树回读核验总2281934 bytes；九页 HTML、共享 CSS/JS 及资产说明已同步精修，保留旧 PNG 与图鉴原 blob。静态检查9页、175处站内引用、14处 WebP 引用无缺失；候选提交 `9422ad8f8dfe47d38dc0b1434d6b141b2e292a57`，[草稿 PR #1](https://github.com/lovejiaowu-hue/OpenHuaxia/pull/1)。main 保留 Agent 31 新增考据更新。容器 Git/公开源码下载不可用，浏览器验收及史料授权审校待完成，PR 未合入，线上仍为原版本；不更新资产 public_path。详见 E 阶段任务单。
+
+## V0.2-E 预览合入 · 2026-12-06
+
+主理人明确授权合入并自行访问验证。PR #1 已合并（`b2d26636c9b3daefd89ff8dce2fb93055526b51e`），main 回读确认八张 WebP、首页新版引用和页脚标记，原大明图鉴 blob 不变；保留并行考据成果及旧 PNG。资产索引已更新公开仓库路径，draft 与待审校标识保留。尚未独立确认 GitHub Pages 实际部署及浏览器表现；这不是最终封版。线上验收入口 https://lovejiaowu-hue.github.io/OpenHuaxia/ ，E.3 动态文明体验待后续推进。
