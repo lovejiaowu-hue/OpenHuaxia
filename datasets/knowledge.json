@@ -38,9 +38,9 @@
   {
     "id": "OH-K-004",
     "title": "衣礼长明",
-    "chapter": "lower",
+    "chapter": "extra",
     "track": "FICTION",
-    "path": "knowledge/timeline/lower.md",
+    "path": "knowledge/timeline/extra.md",
     "status": "draft",
     "source_refs": [
       "https://github.com/lovejiaowu-hue/zhengde-tiangong"
@@ -50,9 +50,9 @@
   {
     "id": "OH-K-005",
     "title": "衣礼沉沦",
-    "chapter": "extra",
+    "chapter": "lower",
     "track": "HISTORY",
-    "path": "knowledge/timeline/extra.md",
+    "path": "knowledge/timeline/lower.md",
     "status": "draft",
     "source_refs": [
       "sources/README.md"

@@ -46,23 +46,6 @@
   ],
   "lower": [
     {
-      "period": "大明基线",
-      "attire": "明代衣冠",
-      "ritual": "明代礼仪",
-      "track": "HISTORY",
-      "status": "draft"
-    },
-    {
-      "period": "新明平行世界",
-      "attire": "衣冠延续与发展",
-      "ritual": "礼仪延续与发展",
-      "track": "FICTION",
-      "status": "draft",
-      "source": "https://github.com/lovejiaowu-hue/zhengde-tiangong"
-    }
-  ],
-  "extra": [
-    {
       "period": "明清之际",
       "attire": "衣冠制度及民间穿着变化",
       "ritual": "礼俗变化与连续性",
@@ -89,6 +72,23 @@
       "ritual": "现代交往、传统仪节传承与创新",
       "track": "HISTORY",
       "status": "draft"
+    }
+  ],
+  "extra": [
+    {
+      "period": "大明基线",
+      "attire": "明代衣冠",
+      "ritual": "明代礼仪",
+      "track": "HISTORY",
+      "status": "draft"
+    },
+    {
+      "period": "新明平行世界",
+      "attire": "衣冠延续与发展",
+      "ritual": "礼仪延续与发展",
+      "track": "FICTION",
+      "status": "draft",
+      "source": "https://github.com/lovejiaowu-hue/zhengde-tiangong"
     }
   ],
   "convergence": {
