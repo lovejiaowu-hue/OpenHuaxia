@@ -1,0 +1,16 @@
+/* E.3 only: fixed-size indicator and one-shot image motion; no document reflow. */
+.journey-meter{position:absolute;inset:auto 0 0;height:3px;pointer-events:none;background:#b49a6520}
+.journey-meter span{display:block;height:100%;background:#d5b677;transform:scaleX(0);transform-origin:left center}
+.journey-rail{display:none}
+@media(min-width:1321px) and (min-height:540px){
+ .journey-rail{position:fixed;right:6px;top:50%;transform:translateY(-50%);z-index:20;display:grid;padding:4px 1px;border:1px solid #b49a6570;border-radius:20px;background:#142329dc}
+ .journey-rail a{display:grid;place-items:center;width:30px;height:30px;text-decoration:none;color:#e2c58d;border-radius:50%}
+ .journey-rail a:before{content:"";width:6px;height:6px;border:1px solid currentColor;border-radius:50%;box-sizing:border-box}
+ .journey-rail a[aria-current="location"]:before{width:10px;height:10px;background:currentColor}
+ .journey-rail a:hover{background:#ffffff15}
+}
+@media(prefers-reduced-motion:no-preference){
+ .journey-entered .panel-image{animation:journey-arrive .85s ease-out both}
+ @keyframes journey-arrive{from{transform:scale(1.018)}to{transform:scale(1)}}
+}
+@media(prefers-reduced-motion:reduce){.journey-entered .panel-image{animation:none}}
