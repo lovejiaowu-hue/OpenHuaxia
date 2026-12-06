@@ -1,5 +1,5 @@
 {
-  "version": "3.0-A",
+  "version": "3.0-BC.2",
   "status": "draft",
   "track": "RECONSTRUCTION",
   "level": "L1",
@@ -39,5 +39,82 @@
     "version": "r159",
     "license": "MIT",
     "source": "https://github.com/mrdoob/three.js/tree/r159"
+  },
+  "composition": "A base GLB + local CC0 anatomical JSON + runtime cloth refinement",
+  "portraits": [
+    {
+      "id": "dao",
+      "path": "models/portrait-dao.json",
+      "headVertices": 4280,
+      "headTriangles": 8504,
+      "handVertices": 3298,
+      "handTriangles": 6552,
+      "bytes": 391114
+    },
+    {
+      "id": "ao",
+      "path": "models/portrait-ao.json",
+      "headVertices": 4280,
+      "headTriangles": 8504,
+      "handVertices": 3298,
+      "handTriangles": 6552,
+      "bytes": 390994
+    }
+  ],
+  "makehuman": {
+    "license": "CC0-1.0",
+    "upstream": "https://github.com/makehumancommunity/makehuman",
+    "commit": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+    "source": [
+      {
+        "path": "makehuman/data/3dobjs/base.obj",
+        "blob": "d26635e9326e3cca30778fd7b9c00062b03cce09"
+      },
+      {
+        "path": "makehuman/data/targets/macrodetails/asian-male-young.target",
+        "blob": "8cd3ef3e9ddb06ee2d166f75f9ac10871251f938"
+      },
+      {
+        "path": "makehuman/data/targets/macrodetails/asian-female-young.target",
+        "blob": "f862c96add11c31ab1ca75c69e1c67ae5e0e3d5f"
+      }
+    ],
+    "licenseFile": "models/LICENSE-MAKEHUMAN-CC0.md"
+  },
+  "portraitAssetVersion": "3.0-BC.1",
+  "runtimePortraitDetail": {
+    "method": "boundary-aware blended Loop subdivision; eye recess fit; procedural microtextures",
+    "headVertices": 17063,
+    "headTriangles": 34016,
+    "stats": {
+      "dao": {
+        "vertices": 17063,
+        "triangles": 34016,
+        "eyes": [
+          {
+            "front": 0.07760566903320316,
+            "recess": 0.05233092441153493
+          },
+          {
+            "front": 0.07760566903320315,
+            "recess": 0.05233092441153493
+          }
+        ]
+      },
+      "ao": {
+        "vertices": 17063,
+        "triangles": 34016,
+        "eyes": [
+          {
+            "front": 0.06293764652980362,
+            "recess": 0.042122873086685025
+          },
+          {
+            "front": 0.06293764652980362,
+            "recess": 0.042122873086685025
+          }
+        ]
+      }
+    }
   }
 }
