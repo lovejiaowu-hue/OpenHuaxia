@@ -290,8 +290,8 @@
     "license": "pending-review",
     "ai_generated": true,
     "public_path": "docs/demos/zhengde-scroll/index.html",
-    "version": "0.7",
-    "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 正德天工 · 数字画卷 / ZT-DEMO-V0.6.html；ZT-ENGINE-V0.6.zip；ZT-ASSET-INDEX-V0.6.json",
-    "notes": "核心数字文化资产；V0.1–V0.6版本保留；V0.6为当前研发基线，锁定主人公脸部、冠帽、龙纹及玉带，衣袍微动和皇上挥手；保持V0.3水车效果。未合入官网或发布，最终体验、移动端、授权审校待完成。 2026-12-06 主理人认可V0.6，PR #2已合并，Pages部署运行47655899567成功；仅技术预览，仍为draft。V0.7候选在私有Drive，尚未替换官网，见专题索引。 2026-12-06 最新决定：独立画卷任务维护，仅以功能页与关联资产登记接入文化官网，研发路线分开。 本轮恢复已获认可的 V0.7 运行副本，V0.6 历史版保留，V0.8-A 候选不发布；Pages 待核验。"
+    "version": "0.8-B",
+    "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 正德天工 · 数字画卷 / ZT-DEMO-V0.8-B.html；ZT-ENGINE-V0.8-B.zip",
+    "notes": "独立研发、统一展示；V0.7 已获主理人体验认可。2026-12-06 主理人授权合入 V0.8-B 电影级运镜与主题音乐技术预览，保留 V0.6/0.7 历史入口；原画及动画引擎不变，专题索引记录完整 SHA-256。FICTION、draft、授权待审校；Pages 部署与线上体验另行核验。"
   }
 ]
