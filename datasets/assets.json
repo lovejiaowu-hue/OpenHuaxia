@@ -53,5 +53,81 @@
     "storage": "GitHub: docs/demos/ming-hanfu-complete.html",
     "public_path": "demos/ming-hanfu-complete.html",
     "notes": "AI辅助生成的HTML/CSS/SVG/JavaScript艺术化演绎，非严格文物复原；应主理人要求接入官网技术预览，保留 draft 状态。逐套史料、授权与视觉审校待完成。public_path 为预期发布路径，不代表部署已验证。"
+  },
+  {
+    "id": "OH-ILL-001",
+    "title": "首页视觉设计稿",
+    "kind": "illustration",
+    "chapter": "shared",
+    "track": [
+      "MODERN"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "design/website/V0.2-DESIGN-BRIEF.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / OH-WEB-V0.2-A-首页设计稿.png",
+    "public_path": null,
+    "notes": "AI 生成界面视觉参考，主理人认可方向；非已实现网页。"
+  },
+  {
+    "id": "OH-ILL-002",
+    "title": "大明衣冠首屏高清图",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "design/website/V0.2-DESIGN-BRIEF.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-01-大明衣冠-首屏.png；WEB-01-大明衣冠-超宽备选.png",
+    "public_path": null,
+    "notes": "独立生成高清候选图；非严格历史复原，待形制与视觉审校。"
+  },
+  {
+    "id": "OH-ILL-003",
+    "title": "衣礼复兴当代生活高清图",
+    "kind": "illustration",
+    "chapter": "revival",
+    "track": [
+      "MODERN"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "design/website/V0.2-DESIGN-BRIEF.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-06-衣礼复兴-当代生活.png",
+    "public_path": null,
+    "notes": "独立生成高清候选图；当代生活场景艺术演绎。"
+  },
+  {
+    "id": "OH-ILL-004",
+    "title": "官网核心视觉素材总览与预览包",
+    "kind": "illustration",
+    "chapter": "shared",
+    "track": [
+      "MODERN"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "design/website/V0.2-DESIGN-BRIEF.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / OH-WEB-V0.2-核心视觉素材总览.png；OpenHuaxia-V0.2-assets-preview.zip",
+    "public_path": null,
+    "notes": "WEB-02/03/04/05/07/08及装饰、纹理图由素材总览裁切，仅供布局预览，非独立高清成品；近代场景不是历史照片。"
   }
 ]
