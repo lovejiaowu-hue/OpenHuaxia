@@ -1,0 +1,43 @@
+{
+  "version": "3.0-A",
+  "status": "draft",
+  "track": "RECONSTRUCTION",
+  "level": "L1",
+  "source": "research/dynasties/ming-hanfu.md",
+  "ai_generated": true,
+  "models": [
+    {
+      "id": "dao",
+      "path": "models/dao.glb",
+      "bytes": 1040852,
+      "vertices": 23592,
+      "triangles": 43888,
+      "parts": 24,
+      "git_blob": "100675b3cccd553cc6fc4cecee62d07e582e753b",
+      "evidence": [
+        "O01",
+        "M04"
+      ]
+    },
+    {
+      "id": "ao",
+      "path": "models/ao.glb",
+      "bytes": 1662532,
+      "vertices": 37786,
+      "triangles": 71208,
+      "parts": 28,
+      "git_blob": "6defba3c22c9212264a1d8fcf98cbbf9bc05227c",
+      "evidence": [
+        "O03",
+        "O07",
+        "M04"
+      ]
+    }
+  ],
+  "engine": {
+    "name": "Three.js",
+    "version": "r159",
+    "license": "MIT",
+    "source": "https://github.com/mrdoob/three.js/tree/r159"
+  }
+}

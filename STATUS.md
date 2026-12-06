@@ -89,3 +89,7 @@ WEB-07/08 已入库并回读验证 MD5，登记 OH-ILL-009/010；累计六张独
 ## OH-DEMO-002 V0.8-C 正德新政开元 · 候选
 
 主理人同意推进动态启幕与 WebP 优化。新增独立启幕层：右向左开卷（4.5s）、曙光、6.5s 序章、等待原画准备完成后淡出，支持跳过、重看、减少动态效果及失败重试。原 PNG 3794941 bytes 留 Drive；WebP 581478 bytes（1916×821，减少84.7%，SHA-256 db7af34ad4814f7562c6f78712cf4c813a3f27c9696f6ce54c6c390b647bf5cf），AI 虚构候选，不覆盖原画。V0.8-B 引擎、音轨、原画分片和校验值不变；新增启幕 JS 9082 bytes。Drive 已归档 ZT-OPENING-01-正德新政开元·帝国新章.webp、ZT-OPENING-V0.8-C.js、ZT-DEMO-V0.8-C.html、ZT-PREVIEW-V0.8-C.png、ZT-MOBILE-PREVIEW-V0.8-C.png；离线 HTML SHA-256 f9f76cafece0ed5870a6955fe8538ba06e7a4e97d8b17f850f6479f5029b112a。Chromium 对完整离线 HTML 直接注入测试1440×900、390×844及减少动态效果，自动/跳过/重看、原画加载、运镜与音乐控件通过，无 JS 异常；受限容器禁止真实导航，Pages 部署、真实网络及实机体验待验收。官网首屏先请求轻量启幕资源，再加载既有原画，未缩减原画/音频总量。此轮为候选，不替换 main 现行版本；后续主理人确认再合入。FICTION/draft/许可待审校。
+
+## OH-DEMO-003 · 大明衣冠 3D V3.0-A · 2026-12-07
+
+主理人暂停官网 E.3—E.6 常规精修，授权独立 3D 图鉴研发并接入官网。新增 [专项计划](design/3d/MING-HANFU-V3.0.md)、[三维展厅](docs/demos/ming-hanfu-3d/index.html)、GLB 样衣及生成器，恢复原 SVG 图鉴路径不变；大明页、数字工坊入口接入。首批道袍/立领袄裙为 L1 工程样衣，非高精度历史复原或真人级数字人。Three.js r159 本地固定依赖，零 CDN。下一轮优先人体、裁片、材质与考据；真实 WebGL/实机、Drive 归档及授权待完成。Pages 实际发布另行核验；正德天工画卷不改。

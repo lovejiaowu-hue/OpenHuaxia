@@ -293,5 +293,26 @@
     "version": "0.8-B",
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 正德天工 · 数字画卷 / ZT-DEMO-V0.8-B.html；ZT-ENGINE-V0.8-B.zip",
     "notes": "独立研发、统一展示；V0.7 已获主理人体验认可。2026-12-06 主理人授权合入 V0.8-B 电影级运镜与主题音乐技术预览，保留 V0.6/0.7 历史入口；原画及动画引擎不变，专题索引记录完整 SHA-256。FICTION、draft、授权待审校；Pages 部署与线上体验另行核验。"
+  },
+  {
+    "id": "OH-DEMO-003",
+    "title": "大明衣冠 · 3D交互数字图鉴",
+    "kind": "demo",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "source_refs": [
+      "research/dynasties/ming-hanfu.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "docs/demos/ming-hanfu-3d/manifest.json"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "public_path": "docs/demos/ming-hanfu-3d/index.html",
+    "version": "3.0-A",
+    "storage": "GitHub: original procedural generator and GLB runtime assets; private Drive archival pending",
+    "notes": "L1 工程样衣；道袍、立领袄裙；52个网格部件、115096三角面。高精度人体/服饰裁片/布料及史料复原待推进。Three.js r159 MIT 依赖单独保留许可。"
   }
 ]
