@@ -253,45 +253,5 @@
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-08-文明尾声-E1候选.png",
     "public_path": "docs/assets/v02/sunset.webp",
     "notes": "独立 PNG 原图 2172×724 px，2970588 bytes，Drive 回读及 MD5 一致。古今城市与山水融合的愿景艺术意象，非真实地理或历史照片；授权和裁切待审校。 网页候选副本：sunset.webp（309866 bytes），已完成 WebP 转换及解码校验，存于私有 Drive 同目录 OpenHuaxia-V0.2-E1-WebP.zip； 2026-12-06：主理人授权 PR #1 合入 main，作为 V0.2-E 技术预览接入；实际 Pages 与文化审校待验收。"
-  },
-  {
-    "id": "OH-ILL-011",
-    "title": "正德天工 · 从应州到四海核心美术资产组",
-    "kind": "illustration",
-    "chapter": "extra",
-    "track": [
-      "FICTION"
-    ],
-    "status": "draft",
-    "source_refs": [
-      "assets/zhengde-scroll/README.md",
-      "knowledge/timeline/extra.md"
-    ],
-    "license": "pending-review",
-    "ai_generated": true,
-    "public_path": null,
-    "version": "1.0",
-    "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 正德天工 · 数字画卷",
-    "notes": "主理人2026-12-06指定核心资产；11张源图及8张版本验收图回读存在，逐项文件名见专题索引。原画母版不可破坏，AI补绘及动作图仅为衍生参考；非史实或新增正典。授权待审校。"
-  },
-  {
-    "id": "OH-DEMO-002",
-    "title": "正德天工 · 从应州到四海互动数字画卷",
-    "kind": "demo",
-    "chapter": "extra",
-    "track": [
-      "FICTION"
-    ],
-    "status": "draft",
-    "source_refs": [
-      "assets/zhengde-scroll/README.md",
-      "knowledge/timeline/extra.md"
-    ],
-    "license": "pending-review",
-    "ai_generated": true,
-    "public_path": "docs/demos/zhengde-scroll/index.html",
-    "version": "0.6",
-    "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 正德天工 · 数字画卷 / ZT-DEMO-V0.6.html；ZT-ENGINE-V0.6.zip；ZT-ASSET-INDEX-V0.6.json",
-    "notes": "核心数字文化资产；V0.1–V0.6版本保留；V0.6为当前研发基线，锁定主人公脸部、冠帽、龙纹及玉带，衣袍微动和皇上挥手；保持V0.3水车效果。未合入官网或发布，最终体验、移动端、授权审校待完成。 2026-12-06 主理人认可V0.6，PR #2已合并，Pages部署运行47655899567成功；仅技术预览，仍为draft。V0.7候选在私有Drive，尚未替换官网，见专题索引。"
   }
 ]
