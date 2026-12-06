@@ -41,3 +41,7 @@ WEB-02 历代衣冠、WEB-03 大明衣冠两张 2172×724 px 独立超宽候选�
 ## V0.2-E.1 原件归档与网页优化交付 · 2026-12-06
 
 WEB-07/08 已入库并回读验证 MD5，登记 OH-ILL-009/010；累计六张独立候选全部归档（6/6）。既有首屏/复兴已回读初筛，八张 WebP 候选合计2281934 bytes，相比 PNG 原件23965473 bytes 减少90.48%。优化包及哈希清单已归档 Drive。新增 `tools/build_e1_preview.py` 作为隔离预览构建工具，真实资产包与模拟目录测试通过，main 九页及 CSS 13处引用回读核对。容器 Git 网络不可用，未完成真实站点预览运行、浏览器和授权/史料审校，不修改 docs 或 Pages；E.1 资产制作归档完成，接入验收待完成。详见 [E.1 任务单](design/website/V0.2-E-TASKS.md)。
+
+## V0.2-E.1 接入 / E.2 首轮视觉精修候选 · 2026-12-06
+
+八张 WebP 已通过 GitHub 二进制接口真实提交至候选分支 `v02-e-visual-refinement`，树回读核验总2281934 bytes；九页 HTML、共享 CSS/JS 及资产说明已同步精修，保留旧 PNG 与图鉴原 blob。静态检查9页、175处站内引用、14处 WebP 引用无缺失；候选提交 `9422ad8f8dfe47d38dc0b1434d6b141b2e292a57`，[草稿 PR #1](https://github.com/lovejiaowu-hue/OpenHuaxia/pull/1)。main 保留 Agent 31 新增考据更新。容器 Git/公开源码下载不可用，浏览器验收及史料授权审校待完成，PR 未合入，线上仍为原版本；不更新资产 public_path。详见 E 阶段任务单。
