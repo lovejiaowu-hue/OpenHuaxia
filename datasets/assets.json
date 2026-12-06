@@ -50,8 +50,8 @@
     ],
     "license": "MIT (code); CC BY-SA 4.0 (eligible original cultural content)",
     "ai_generated": true,
-    "storage": "GitHub: demos/ming-hanfu-complete.html",
-    "public_path": null,
-    "notes": "AI辅助生成的HTML/CSS/SVG/JavaScript艺术化演绎，非严格文物复原；专题文档为研究任务索引，尚未完成逐套史料及授权审校。保留原始交付文件，待主理人验收；未发布至文化官网。"
+    "storage": "GitHub: docs/demos/ming-hanfu-complete.html",
+    "public_path": "demos/ming-hanfu-complete.html",
+    "notes": "AI辅助生成的HTML/CSS/SVG/JavaScript艺术化演绎，非严格文物复原；应主理人要求接入官网技术预览，保留 draft 状态。逐套史料、授权与视觉审校待完成。public_path 为预期发布路径，不代表部署已验证。"
   }
 ]

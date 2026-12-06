@@ -8,4 +8,4 @@
 
 ## OH-002 阶段交付 · 2026-12-06
 
-已归档 [大明衣冠男女服饰图鉴 V2.0](demos/ming-hanfu-complete.html)，资产编号 OH-DEMO-001，状态 draft；待主理人体验、逐套史料与授权审校，随后决定是否接入官网。此次不修改 docs/ 或 Pages 配置。
+已归档 [大明衣冠男女服饰图鉴 V2.0](docs/demos/ming-hanfu-complete.html)，资产编号 OH-DEMO-001，状态 draft；待主理人体验、逐套史料与授权审校，已按主理人要求接入官网交互技术预览，保持 draft 状态。源码迁移至 docs/demos/，旧入口兼容跳转；首页、大明专题与知识资产库均可导航。待核验 Pages 部署与体验，不修改 Pages 配置。

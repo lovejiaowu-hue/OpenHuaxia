@@ -5,3 +5,5 @@
 GitHub Pages：Settings → Pages → Deploy from a branch → main /docs → Save。需管理端设置；提交源码不代表已上线。网站仅发布项目介绍、明确标识的研究框架与设定提案，不展示未审校图稿。
 
 正式知识和数字资产在仓库 knowledge、research、assets、datasets 中维护。
+
+OH-DEMO-001：应主理人要求，官网大明衣冠专题提供 [V2.0 交互技术预览](demos/ming-hanfu-complete.html)。本次仅开放明确标注的原创技术演示，非历史复原定稿，不改变其他未审校图稿的发布要求。源码唯一维护位置为 `docs/demos/`，`demos/` 保留索引与兼容入口。仍需核验 Pages 部署及史料、视觉与授权审校。
