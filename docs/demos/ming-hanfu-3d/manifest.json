@@ -1,5 +1,5 @@
 {
-  "version": "3.0-BC.3-M",
+  "version": "3.0-BC.4-M",
   "status": "draft",
   "track": "RECONSTRUCTION",
   "level": "L1",
@@ -126,6 +126,32 @@
     "degenerate": 0,
     "reference": "O01/M04, 130cm length / 240cm extended sleeve span (published reference, not calibrated reconstruction)",
     "female": "unchanged BC.2",
-    "method": "independent front/back panels, inner side flap, hanging sleeve, annular cuff, curved lapel, segmented cap"
+    "method": "independent front/back panels, inner side flap, hanging sleeve, annular cuff, curved lapel, segmented cap",
+    "textile": {
+      "module": "dao-textile.js",
+      "method": "constrained numerical relaxation of authored fold field; procedural woven albedo/roughness/normal, periodic UV",
+      "grid": [
+        128,
+        81
+      ],
+      "iterations": 32,
+      "maxFoldM": 0.02704466752055678,
+      "maxAdjustmentM": 0.0006799791437077027,
+      "angularGradientEnergyReductionPct": 4.504742308469433,
+      "texture": [
+        512,
+        512
+      ],
+      "albedoRange": [
+        212,
+        231
+      ],
+      "roughnessRange": [
+        111,
+        164
+      ],
+      "maxNormalQuantizationError": 0.004434611554624324,
+      "physicalSimulation": false
+    }
   }
 }

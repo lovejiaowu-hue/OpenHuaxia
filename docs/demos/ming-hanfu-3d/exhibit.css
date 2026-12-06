@@ -4,3 +4,5 @@
 
 /* B/C close-up controls */
 .stage-tools{flex-wrap:wrap}.stage-tools button{white-space:nowrap}
+
+.stage-tools [hidden],.controls [hidden]{display:none!important}
