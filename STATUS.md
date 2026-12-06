@@ -57,3 +57,9 @@ WEB-07/08 已入库并回读验证 MD5，登记 OH-ILL-009/010；累计六张独
 ## 正德天工数字画卷核心资产归档 · 2026-12-06
 
 主理人指定核心资产。私有 Drive「正德天工 · 数字画卷」回读确认37份文件（11张美术源图、8张验收图、12份HTML/ZIP、5份版本JSON及1份总索引），补齐V0.1及V0.6静止对照。正式登记 [专题资产索引](assets/zhengde-scroll/README.md)，OH-ILL-011 / OH-DEMO-002；V0.6为研发基线，主角原图保护及水车回归为硬约束。归属extra/FICTION，draft，授权与最终视觉/跨端验收待完成；本次仅治理归档，不修改官网、Pages或正典。V0.7待推进。
+
+## OH-DEMO-002 / E.3 · V0.6 合入及 V0.7 候选 · 2026-12-06
+
+主理人认可 V0.6 并授权合入。[PR #2](https://github.com/lovejiaowu-hue/OpenHuaxia/pull/2) 已合并至 main（c2db34df03e41838645ce04e7975fdcd9cab3ab7），Pages 构建与部署运行 47655899567 completed/success。新增 [独立数字画卷入口](https://lovejiaowu-hue.github.io/OpenHuaxia/demos/zhengde-scroll/index.html) 及番外、数字工坊导航，保留首页和原衣冠图鉴；17个分片与原HTML Git blob SHA 一致，加载器校验原HTML SHA-256。线上实际交互尚待人工验收。
+
+V0.7 全局融合候选已归档 Drive 并回读确认5份新增文件，共42份。Chromium 8时刻两处脸部RGB差异0、61份素材哈希一致、水车函数不变、390px移动视口无横向溢出；保留 V0.6 在线基线，V0.7 待主理人体验，不视作已发布。仍保留 FICTION、draft 与许可待审校状态。详见 [专题资产索引](assets/zhengde-scroll/README.md)。
