@@ -29,3 +29,7 @@
 坚持史料真实性、文化主体性、现代人格平等。代码 MIT；可授权原创文化内容 CC BY-SA 4.0；第三方遵循原许可。欢迎 Issue/PR 贡献与纠错。
 
 [研究规范](standards/RESEARCH.md) · [贡献指南](CONTRIBUTING.md) · [社区准则](CODE_OF_CONDUCT.md) · [当前状态](STATUS.md)
+
+## 长期建设策划
+
+[顶层产品架构与长期建设纲要 V1.0](design/PRODUCT-ARCHITECTURE-V1.0.md)（Agent 11 策划基线；新增里程碑、知识模型及 V0.3 预研方案待阶段审定，正式路线图不变）。
