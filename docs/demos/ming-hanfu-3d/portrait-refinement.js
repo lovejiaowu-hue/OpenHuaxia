@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {applyDao} from './dao-refinement.js';
 import {subdivide,fitEyes,portraitTexture,anatomicalUV,makeEye} from './portrait-detail.js';
 // CC0-derived anatomy and original procedural fabric finish.
 export async function refineModel(model,key,renderer){
@@ -22,4 +23,5 @@ export async function refineModel(model,key,renderer){
  if(!female&&(n==='outer-robe'||n==='outer-hem')){const g=m.geometry,uv=g.attributes.uv,pos=g.attributes.position,ind=g.index.array,keep=[];for(let j=0;j<ind.length;j+=3){const q=[ind[j],ind[j+1],ind[j+2]],u=q.reduce((s,k)=>s+uv.getX(k),0)/3,y=q.reduce((s,k)=>s+pos.getY(k),0)/3;if(!(y<.79&&(Math.abs(u-.25)<.0101||Math.abs(u-.75)<.0101)))keep.push(...q)}g.setIndex(keep);g.computeVertexNormals()}
  if(female&&(n==='mamian-skirt'||n==='skirt-hem')){const g=m.geometry,p=g.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i),a=Math.atan2(x/.30,z/.21),side=THREE.MathUtils.smoothstep(Math.abs(Math.sin(a)),.47,.80),t=THREE.MathUtils.clamp((1.015-y)/.94,0,1),fold=.0055*side*(.35+.65*t)*Math.tanh(Math.sin(a*26+.35*Math.sin(y*9))*2.6);p.setXYZ(i,x+Math.sin(a)*fold,y,z+Math.cos(a)*fold*.74)}p.needsUpdate=true;g.computeVertexNormals();g.computeBoundingSphere()}
  });
+ if(!female)applyDao(model,renderer);
 }

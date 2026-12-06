@@ -1,5 +1,5 @@
 {
-  "version": "3.0-BC.2",
+  "version": "3.0-BC.3-M",
   "status": "draft",
   "track": "RECONSTRUCTION",
   "level": "L1",
@@ -116,5 +116,16 @@
         ]
       }
     }
+  },
+  "maleGarment": {
+    "module": "dao-refinement.js",
+    "level": "L1",
+    "parts": 32,
+    "vertices": 43184,
+    "triangles": 81188,
+    "degenerate": 0,
+    "reference": "O01/M04, 130cm length / 240cm extended sleeve span (published reference, not calibrated reconstruction)",
+    "female": "unchanged BC.2",
+    "method": "independent front/back panels, inner side flap, hanging sleeve, annular cuff, curved lapel, segmented cap"
   }
 }
