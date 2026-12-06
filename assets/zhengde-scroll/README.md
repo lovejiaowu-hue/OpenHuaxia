@@ -45,3 +45,12 @@ V0.1–V0.6 均有 ZT-DEMO-V0.x.html 与 ZT-ENGINE-V0.x.zip；V0.2–V0.6 另有
 主理人认可 V0.6 并授权合入；[PR #2](https://github.com/lovejiaowu-hue/OpenHuaxia/pull/2) 已合并（c2db34df03e41838645ce04e7975fdcd9cab3ab7），Pages 构建与部署运行 47655899567 已成功。官网独立入口 [正德天工](https://lovejiaowu-hue.github.io/OpenHuaxia/demos/zhengde-scroll/index.html)。原 HTML 15017711 bytes 按 17 个分片无损部署，逐个 blob SHA 与本地文件一致；浏览器加载器按 SHA-256 验证重组，官网入口接入 extra 与 workshop，原首页及衣冠图鉴未改动。仅公开演示运行副本，私有源件和工程包不公开。实际线上动态体验仍待人工验证。
 
 V0.7 候选已完成并归档私有 Drive：ZT-DEMO-V0.7.html、ZT-ENGINE-V0.7.zip、ZT-ASSET-INDEX-V0.7.json、ZT-PREVIEW-V0.7.png、ZT-MOBILE-PREVIEW-V0.7.png。目录回读共42份文件（11张源图、10张预览/验收图、14份HTML/ZIP、6份版本JSON、1份历史总索引）。V0.7 优化海船倒影渐隐、道路景深排序、微量扬尘、挥手周期协调；61份原素材及水车函数不变；Chromium 8时刻脸部RGB差异0，390px视口无横向溢出；实机、长时间视觉及授权待验收。V0.6 为官网已合入的技术预览基线，V0.7 不替换线上版本，保持 draft。
+
+
+## V0.7 主理人验收 / V0.8-A 沉浸观卷候选 · 2026-12-06
+
+主理人明确确认“正德天工 · v0.7已验收，可以继续推进了。”V0.7 成为后续研发基线。Drive 原始 HTML 15019583 bytes，SHA-256 96285f7e0e31f1c92cd379fa2eee66da5ed3d13dbf2319ff524e2c57f5f8a305；使用已发布的 V0.6 分片及 11 项字符差量重组，V0.6 和 V0.7 原文件在容器中逐字节比对通过，差量提交 2a2a41651553b5c647ab656f6ec336bbf448aa31，入口提交 9294b9bf69085c9c1d148d868702466f8d8e8d1b；入口运行时校验两版 SHA-256，`?version=0.6` 保留历史版。源码已回读，Pages 实际部署另行核验。
+
+V0.8-A 候选新增全卷/衣冠/市井/天工/四海五个视角、1–2.6倍缩放、拖移、定时巡游、纯净观卷；原始 Canvas 引擎及内嵌 61 份资产完全一致。Chromium 直接注入自包含 HTML 验证 1440/390px、缩放后原 Canvas 像素不变、纯净模式、巡游切换、重置、手机无横向溢出、无 JS 异常。实际 file:// 和 localhost 导航受环境限制，未完成真实页面/全屏/实机与长时间性能实测；巡游当前为定时切换视角，连续平滑运镜留下一轮。私有 Drive 已新增 ZT-DEMO-V0.8.html（15023833 bytes，SHA-256 c634bab5712e9f49e730c00912ca75db4a7c31f08a53f7645c770688de9dd3a1，回读匹配）、ZT-PREVIEW-V0.8.png、ZT-MOBILE-PREVIEW-V0.8.png；候选不替换默认 V0.7，待主理人体验。原始资产不覆盖，FICTION/draft/许可待审校状态不变。
+
+后续建议：V0.8-B 平滑运镜及全屏/触控精修；V0.9 场景文明叙事；V1.0 跨端性能及展品候选封版；V1.1 音效与视频衍生（需审定）。
