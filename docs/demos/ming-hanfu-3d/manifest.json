@@ -1,5 +1,5 @@
 {
-  "version": "3.0-BC.4-M",
+  "version": "3.0-BC.5-M",
   "status": "draft",
   "track": "RECONSTRUCTION",
   "level": "L1",
@@ -153,5 +153,23 @@
       "maxNormalQuantizationError": 0.004434611554624324,
       "physicalSimulation": false
     }
+  },
+  "malePortrait": {
+    "module": "male-portrait.js",
+    "headAndNeckVertices": 18359,
+    "headAndNeckTriangles": 36608,
+    "neckBoundary": 108,
+    "neckTriangles": 2592,
+    "handTriangles": 26208,
+    "browStrands": 156,
+    "browTriangles": 1560,
+    "degenerate": 0,
+    "skinTexture": [
+      256,
+      256
+    ],
+    "method": "boundary-connected neck, projected eyebrow ribbons, procedural skin tint/normal/roughness, cuff-aligned subdivided hands",
+    "female": "unchanged BC.2",
+    "historicalPortrait": false
   }
 }

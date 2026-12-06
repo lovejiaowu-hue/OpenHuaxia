@@ -48,7 +48,7 @@ function buildDao(){
  return parts;
 }
 function applyDao(model,renderer){
- const parts=buildDao(),old=[];model.traverse(m=>{if(!m.isMesh)return;if(m.name.startsWith('sleeve-')&&m.name.endsWith('-hand-anatomical')){const s=m.name.startsWith('sleeve-left')?-1:1;m.position.x-=s*.205;m.position.y+=.025;return}if(/^(outer-robe|outer-hem|inner-flap|inner-lapel|outer-lapel|closure-edge|waist-tie|sleeve-|square-cap|cap-top)/.test(m.name))old.push(m)});for(const m of old)m.removeFromParent();
+ const parts=buildDao(),old=[];model.traverse(m=>{if(!m.isMesh)return;if(m.name.startsWith('sleeve-')&&m.name.endsWith('-hand-anatomical')){return}if(/^(outer-robe|outer-hem|inner-flap|inner-lapel|outer-lapel|closure-edge|waist-tie|sleeve-|square-cap|cap-top)/.test(m.name))old.push(m)});for(const m of old)m.removeFromParent();
  const mats=makeFabric(renderer);
  for(const a of parts){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(a.p,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(metricUV(a),2));g.setIndex(a.ix);g.computeVertexNormals();g.computeBoundingSphere();const m=new THREE.Mesh(g,mats[a.mat]);m.name=a.name;model.add(m)}
 }
