@@ -89,8 +89,8 @@
     "license": "pending-review",
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-01-大明衣冠-首屏.png；WEB-01-大明衣冠-超宽备选.png",
-    "public_path": null,
-    "notes": "独立生成高清候选图；非严格历史复原，待形制与视觉审校。"
+    "public_path": "assets/v02/hero.png",
+    "notes": "独立生成高清候选图；非严格历史复原，待形制与视觉审校。 V0.2 视觉技术预览使用本地副本，原件保留 Drive。"
   },
   {
     "id": "OH-ILL-003",
@@ -108,8 +108,8 @@
     "license": "pending-review",
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-06-衣礼复兴-当代生活.png",
-    "public_path": null,
-    "notes": "独立生成高清候选图；当代生活场景艺术演绎。"
+    "public_path": "assets/v02/revival.png",
+    "notes": "独立生成高清候选图；当代生活场景艺术演绎。 V0.2 视觉技术预览使用本地副本，原件保留 Drive。"
   },
   {
     "id": "OH-ILL-004",
@@ -127,7 +127,7 @@
     "license": "pending-review",
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / OH-WEB-V0.2-核心视觉素材总览.png；OpenHuaxia-V0.2-assets-preview.zip",
-    "public_path": null,
-    "notes": "WEB-02/03/04/05/07/08及装饰、纹理图由素材总览裁切，仅供布局预览，非独立高清成品；近代场景不是历史照片。"
+    "public_path": "assets/v02/",
+    "notes": "WEB-02/03/04/05/07/08及装饰、纹理图由素材总览裁切，仅供布局预览，非独立高清成品；近代场景不是历史照片。 V0.2 视觉技术预览临时使用 assets/v02/ 下 history.png、ming.png、modern-history.png、new-ming.png、instrument.png、sunset.png 六个裁切稿，页面明确标注；独立高清图待替换，素材总览与 ZIP 仍为私有。"
   }
 ]
