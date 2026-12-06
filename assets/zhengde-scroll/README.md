@@ -4,7 +4,7 @@
 
 ## 私有 Drive 主维护位置
 
-OpenHuaxia · 华夏衣礼 / 正德天工 · 数字画卷。依 ASSETS.md 不在公开仓库披露私人链接，原件不移动、不覆盖；通过有权限的 Drive 目录及文件名定位。2026-12-06 回读确认 33 份文件：11 张美术源图、7 张渲染/验收图、5 个 HTML、5 个工程 ZIP、5 个 JSON 索引。
+OpenHuaxia · 华夏衣礼 / 正德天工 · 数字画卷。依 ASSETS.md 不在公开仓库披露私人链接，原件不移动、不覆盖；通过有权限的 Drive 目录及文件名定位。2026-12-06 回读确认 37 份文件：11 张美术源图、8 张渲染/验收图、6 个 HTML、6 个工程 ZIP、5 个 JSON 索引、1 份核心资产总索引 ZT-CORE-ASSET-CATALOG.md。
 
 | 专题编号 | 私有 Drive 文件名 | 用途 |
 |---|---|---|
@@ -24,13 +24,14 @@ OpenHuaxia · 华夏衣礼 / 正德天工 · 数字画卷。依 ASSETS.md 不在
 
 | 版本 | 主题 |
 |---|---|
+| V0.1 | 美术资产拆解及静态画卷（历史基线） |
 | V0.2 | 环境动态 |
 | V0.3 | 天工器物精修（水车效果获主理人认可） |
 | V0.4 | 地面生命力 |
 | V0.5 | 市井百工 |
 | V0.6 | 主人公原图保护、衣袍微动与挥手 |
 
-每个版本均有 ZT-DEMO-V0.x.html、ZT-ENGINE-V0.x.zip、ZT-ASSET-INDEX-V0.x.json。当前研发基线 V0.6；另有 ZT-PREVIEW-V0.3/0.4/0.5/0.6.png（实际文件分别按版本命名）、ZT-GROUND-PREVIEW-V0.4.png、ZT-NPC-PREVIEW-V0.5.png、ZT-HERO-WAVE-PREVIEW-V0.6.png。运行素材、绑定数据及版本源码在对应工程 ZIP 中；本次目录核验不代表重新执行浏览器测试。
+V0.1–V0.6 均有 ZT-DEMO-V0.x.html 与 ZT-ENGINE-V0.x.zip；V0.2–V0.6 另有 ZT-ASSET-INDEX-V0.x.json。当前研发基线 V0.6；另有 ZT-PREVIEW-V0.3/0.4/0.5/0.6.png（实际文件分别按版本命名）、ZT-GROUND-PREVIEW-V0.4.png、ZT-NPC-PREVIEW-V0.5.png、ZT-HERO-WAVE-PREVIEW-V0.6.png、ZT-HERO-STATIC-PREVIEW-V0.6.png。运行素材、绑定数据及版本源码在对应工程 ZIP 中；本次目录核验不代表重新执行浏览器测试。
 
 ## 保护与发布规则
 
