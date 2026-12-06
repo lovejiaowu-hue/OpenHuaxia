@@ -1,33 +1,31 @@
-# 华夏衣礼 · OpenHuaxia
+# OpenHuaxia · 华夏衣礼
 
-**复华夏衣冠，承礼乐文明。**
+**华夏衣冠 · 承礼乐文明**
 
-[English](README_EN.md) · [项目宣言](MANIFESTO.md) · [路线图](ROADMAP.md) · [贡献指南](CONTRIBUTING.md)
+独立公开的开源文化工程，以汉服与华夏礼仪为双核心，以大明为承上启下的文明枢纽，以衣礼复兴为最终梦想。
 
-OpenHuaxia 是一个公开、非商业优先的数字文化工程，以汉服为入口、华夏礼制为内核、当代传承为目标。坚持文化主体性、史料真实性、现代人格平等。
+[项目宣言](MANIFESTO.md) · [治理共识](DECISIONS.md) · [路线图](ROADMAP.md) · [文化官网](docs/index.html) · [English](README_EN.md)
 
-## 六大体系
+## 一轴两章一番外，双线合流
 
-| 模块 | 内容 |
-|---|---|
-| [华夏衣冠](knowledge/hanfu/README.md) | 历代汉服、男女常服与礼服、形制与复原 |
-| [华夏礼典](knowledge/rituals/README.md) | 揖礼、拜礼、冠笄、婚祭与动作图谱 |
-| [华夏文脉](knowledge/history/README.md) | 先秦至民国礼制演进、征服王朝专题 |
-| [华夏礼乐](knowledge/music-culture/README.md) | 礼乐、节庆、生活美学 |
-| [华夏新礼](knowledge/modern/README.md) | 平等互敬的当代礼仪实践 |
-| [数字工坊](assets/README.md) | 信息图、SVG、HTML、数据与数字展览 |
+| 篇章 | 主旨 | 性质 |
+|---|---|---|
+| [上章·衣礼光复](knowledge/timeline/upper.md) | 先秦至大明，重点研究大明重建衣冠礼制的功绩 | 真实历史 |
+| [下章·衣礼长明](knowledge/timeline/lower.md) | 大明至新明平行世界，衣礼的延续与发展 | 虚构推演 |
+| [番外·衣礼沉沦](knowledge/timeline/extra.md) | 明亡以后至当代，现实衣礼的变迁、断裂、延续与复兴 | 真实历史 |
+| [共同愿景·衣礼复兴](knowledge/timeline/revival.md) | 将平行世界的文化设计与现实世界的传承实践汇合 | 当代倡议 |
 
-## 当前阶段
+正德天工仅为下章内容来源与正典约束，不统摄整个项目。上章与番外独立考据。合流是面向未来的文化实践，不是虚构与真实历史混写。光复、沉沦是研究主题，须以具体史料论证；精选节点不是完整通史，不设置民族对立专门支线。
 
-V0.1 立项初始化。首批专题：明制汉服；华夏礼仪演进与当代复兴。以 Markdown、HTML、CSS、JS 和 GitHub Pages 为首版路线，不引入数据库或复杂 SaaS 架构。
+## 两项公共产品
+- [文化官网](docs/)：公开文化展览。
+- [统一知识与数字资产库](knowledge/README.md)：[资产](assets/README.md) · [数据](datasets/README.md) · [史料](sources/README.md)。
 
-- [项目治理与历史研究原则](standards/RESEARCH.md)
-- [数字资产登记](assets/infographics/README.md)
-- [官网入口源码](docs/index.html)
-- [史料索引](sources/README.md)
+## 六大内容
+[华夏衣冠](knowledge/hanfu/README.md) · [华夏礼典](knowledge/rituals/README.md) · [华夏文脉](knowledge/history/README.md) · [华夏礼乐](knowledge/music-culture/README.md) · [华夏新礼](knowledge/modern/README.md) · [数字工坊](assets/README.md)。
 
-## 许可
+核心专题：[中国人是怎么跪下来的？](research/dynasties/ritual-history.md)。首批数字展：[大明男女常服与礼服](research/dynasties/ming-hanfu.md)。
 
-原创程序代码 MIT；可授权原创文化内容 CC BY-SA 4.0；第三方资料遵循原授权，详见 LICENSE 和 LICENSE-CONTENT。AI 图像为传播示意，不是历史原始证据。
+坚持史料真实性、文化主体性、现代人格平等。代码 MIT；可授权原创文化内容 CC BY-SA 4.0；第三方遵循原许可。欢迎 Issue/PR 贡献与纠错。
 
-欢迎通过 Issue 和 Pull Request 提出有据可查的补充与纠错。
+[研究规范](standards/RESEARCH.md) · [贡献指南](CONTRIBUTING.md) · [社区准则](CODE_OF_CONDUCT.md) · [当前状态](STATUS.md)

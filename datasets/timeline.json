@@ -1,0 +1,100 @@
+{
+  "hinge": "大明",
+  "upper": [
+    {
+      "period": "先秦",
+      "attire": "衣裳、深衣及冠服研究",
+      "ritual": "跪坐、拜礼与礼制溯源",
+      "track": "HISTORY",
+      "status": "draft"
+    },
+    {
+      "period": "秦汉",
+      "attire": "袍服、深衣及冠服研究",
+      "ritual": "国家礼仪与日常交往",
+      "track": "HISTORY",
+      "status": "draft"
+    },
+    {
+      "period": "魏晋南北朝",
+      "attire": "衣袍、襦裙与形制演变",
+      "ritual": "生活姿态与士人礼俗",
+      "track": "HISTORY",
+      "status": "draft"
+    },
+    {
+      "period": "隋唐",
+      "attire": "袍服、襦裙、冠帽研究",
+      "ritual": "国家礼典、家礼及日常礼",
+      "track": "HISTORY",
+      "status": "draft"
+    },
+    {
+      "period": "宋",
+      "attire": "袍服、褙子与裙装研究",
+      "ritual": "高坐、士人交往及家礼",
+      "track": "HISTORY",
+      "status": "draft"
+    },
+    {
+      "period": "大明",
+      "attire": "男女常服、礼服、冠帽与衣冠制度重建",
+      "ritual": "礼制重订、揖拜、家礼和国家礼仪",
+      "track": "HISTORY",
+      "status": "draft"
+    }
+  ],
+  "lower": [
+    {
+      "period": "大明基线",
+      "attire": "明代衣冠",
+      "ritual": "明代礼仪",
+      "track": "HISTORY",
+      "status": "draft"
+    },
+    {
+      "period": "新明平行世界",
+      "attire": "衣冠延续与发展",
+      "ritual": "礼仪延续与发展",
+      "track": "FICTION",
+      "status": "draft",
+      "source": "https://github.com/lovejiaowu-hue/zhengde-tiangong"
+    }
+  ],
+  "extra": [
+    {
+      "period": "明清之际",
+      "attire": "衣冠制度及民间穿着变化",
+      "ritual": "礼俗变化与连续性",
+      "track": "HISTORY",
+      "status": "draft"
+    },
+    {
+      "period": "清代",
+      "attire": "服饰政策、地方与民间衣冠传承",
+      "ritual": "国家礼仪与民间礼俗",
+      "track": "HISTORY",
+      "status": "draft"
+    },
+    {
+      "period": "中华民国",
+      "attire": "近代服装变化及传统衣冠延续",
+      "ritual": "帝制终结后公共礼仪改革",
+      "track": "HISTORY",
+      "status": "draft"
+    },
+    {
+      "period": "1949年至今",
+      "attire": "社会服装变化、汉服研究与当代实践",
+      "ritual": "现代交往、传统仪节传承与创新",
+      "track": "HISTORY",
+      "status": "draft"
+    }
+  ],
+  "convergence": {
+    "title": "衣礼复兴",
+    "track": "MODERN",
+    "status": "draft",
+    "path": "knowledge/timeline/revival.md"
+  }
+}

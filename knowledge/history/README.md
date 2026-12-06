@@ -1,5 +1,5 @@
 # 华夏文脉
 
-[礼仪演进专题](../../research/dynasties/ritual-history.md) · [征服王朝礼制专题](../../research/conquest-dynasties/README.md) · [民国礼制转折](../../research/republic/README.md)。
+[上章·衣礼光复](../timeline/upper.md) · [下章·衣礼长明](../timeline/lower.md) · [番外·衣礼沉沦](../timeline/extra.md) · [共同愿景·衣礼复兴](../timeline/revival.md)。
 
-主线追踪华夏礼仪文化发展；专题支线讨论制度变迁及历史影响，不替代完整中国历史年表。
+大明为共同枢纽，下章为虚构，番外为真实历史，最终合流为当代文化实践愿景。核心专题：[中国人是怎么跪下来的？](../../research/dynasties/ritual-history.md)。

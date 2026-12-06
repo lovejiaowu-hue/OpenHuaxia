@@ -1,5 +1,5 @@
-# 华夏数字工坊
+# 统一数字资产库
 
-[信息图登记](infographics/README.md)。图片原件首先归档于项目 Google Drive 私有目录；GitHub 管理公开发布版本、元数据、版权、研究出处和源码。只有完成审校、版权核验并明确公开授权的素材才纳入公开仓库。原始 Drive 链接不在公共文件中披露。
+[信息图](infographics/README.md) · [插画](illustrations/README.md) · [纹样](patterns/README.md) · [SVG](svg/README.md) · [模型](models/README.md) · [互动演示](../demos/README.md)。
 
-规划目录：illustrations、patterns、svg、models。
+统一登记：[assets.json](../datasets/assets.json)；[资产规范](../standards/ASSETS.md)。Drive 原件保持私有；GitHub 管理公开版本、来源、授权及代码。官网只使用符合发布要求的资产。章归属与内容类型独立标记。

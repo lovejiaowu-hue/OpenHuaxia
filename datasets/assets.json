@@ -1,0 +1,38 @@
+[
+  {
+    "id": "OH-INFO-001",
+    "title": "中国礼仪文明六朝演进图",
+    "kind": "infographic",
+    "chapter": "shared",
+    "track": [
+      "HISTORY",
+      "MODERN"
+    ],
+    "status": "retired",
+    "version": "1",
+    "source_refs": [],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "private Drive",
+    "public_path": null,
+    "notes": "旧框架，待重制"
+  },
+  {
+    "id": "OH-INFO-002",
+    "title": "华夏礼仪的演变与复兴",
+    "kind": "infographic",
+    "chapter": "shared",
+    "track": [
+      "HISTORY",
+      "MODERN"
+    ],
+    "status": "retired",
+    "version": "1",
+    "source_refs": [],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "private Drive",
+    "public_path": null,
+    "notes": "旧框架，待重制"
+  }
+]
