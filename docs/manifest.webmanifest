@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "OpenHuaxia · 华夏衣礼",
+  "short_name": "华夏衣礼",
+  "description": "华夏衣冠 · 承礼乐文明",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#142329",
+  "icons": [
+    {
+      "src": "assets/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
