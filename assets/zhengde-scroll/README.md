@@ -39,3 +39,9 @@ V0.1–V0.6 均有 ZT-DEMO-V0.x.html 与 ZT-ENGINE-V0.x.zip；V0.2–V0.6 另有
 - 保留获认可的 V0.3 水车效果；后续版本回归测试不得退化。
 - 原画、源图、衍生运行素材、预览及工程版本分开识别；保留旧版本。AI 生成或补绘须标识，来源与授权尚待核验的素材不得默认对外授权。
 - 版本当前为 draft；未确认移动端、最终视觉及授权审校。V0.7 待全局融合精修；官网接入按 E.3 独立展品路线另行审定。此次仅登记，不改官网、不发布、不改正德天工正典。
+
+## V0.6 官网接入 / V0.7 研发候选 · 2026-12-06
+
+主理人认可 V0.6 并授权合入；[PR #2](https://github.com/lovejiaowu-hue/OpenHuaxia/pull/2) 已合并（c2db34df03e41838645ce04e7975fdcd9cab3ab7），Pages 构建与部署运行 47655899567 已成功。官网独立入口 [正德天工](https://lovejiaowu-hue.github.io/OpenHuaxia/demos/zhengde-scroll/index.html)。原 HTML 15017711 bytes 按 17 个分片无损部署，逐个 blob SHA 与本地文件一致；浏览器加载器按 SHA-256 验证重组，官网入口接入 extra 与 workshop，原首页及衣冠图鉴未改动。仅公开演示运行副本，私有源件和工程包不公开。实际线上动态体验仍待人工验证。
+
+V0.7 候选已完成并归档私有 Drive：ZT-DEMO-V0.7.html、ZT-ENGINE-V0.7.zip、ZT-ASSET-INDEX-V0.7.json、ZT-PREVIEW-V0.7.png、ZT-MOBILE-PREVIEW-V0.7.png。目录回读共42份文件（11张源图、10张预览/验收图、14份HTML/ZIP、6份版本JSON、1份历史总索引）。V0.7 优化海船倒影渐隐、道路景深排序、微量扬尘、挥手周期协调；61份原素材及水车函数不变；Chromium 8时刻脸部RGB差异0，390px视口无横向溢出；实机、长时间视觉及授权待验收。V0.6 为官网已合入的技术预览基线，V0.7 不替换线上版本，保持 draft。
