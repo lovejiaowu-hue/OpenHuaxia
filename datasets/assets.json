@@ -34,5 +34,24 @@
     "storage": "private Drive",
     "public_path": null,
     "notes": "旧框架，待重制"
+  },
+  {
+    "id": "OH-DEMO-001",
+    "title": "大明衣冠 · 男女服饰图鉴",
+    "kind": "demo",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "2.0",
+    "source_refs": [
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "MIT (code); CC BY-SA 4.0 (eligible original cultural content)",
+    "ai_generated": true,
+    "storage": "GitHub: demos/ming-hanfu-complete.html",
+    "public_path": null,
+    "notes": "AI辅助生成的HTML/CSS/SVG/JavaScript艺术化演绎，非严格文物复原；专题文档为研究任务索引，尚未完成逐套史料及授权审校。保留原始交付文件，待主理人验收；未发布至文化官网。"
   }
 ]
