@@ -90,7 +90,7 @@
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-01-大明衣冠-首屏.png；WEB-01-大明衣冠-超宽备选.png",
     "public_path": "assets/v02/hero.png",
-    "notes": "独立生成高清候选图；非严格历史复原，待形制与视觉审校。 V0.2 视觉技术预览使用本地副本，原件保留 Drive。"
+    "notes": "独立生成高清候选图；非严格历史复原，待形制与视觉审校。 V0.2 视觉技术预览使用本地副本，原件保留 Drive。 网页候选副本：hero.webp（195338 bytes），已完成 WebP 转换及解码校验，存于私有 Drive 同目录 OpenHuaxia-V0.2-E1-WebP.zip；尚未替换线上资源。"
   },
   {
     "id": "OH-ILL-003",
@@ -109,7 +109,7 @@
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-06-衣礼复兴-当代生活.png",
     "public_path": "assets/v02/revival.png",
-    "notes": "独立生成高清候选图；当代生活场景艺术演绎。 V0.2 视觉技术预览使用本地副本，原件保留 Drive。"
+    "notes": "独立生成高清候选图；当代生活场景艺术演绎。 V0.2 视觉技术预览使用本地副本，原件保留 Drive。 网页候选副本：revival.webp（165376 bytes），已完成 WebP 转换及解码校验，存于私有 Drive 同目录 OpenHuaxia-V0.2-E1-WebP.zip；尚未替换线上资源。"
   },
   {
     "id": "OH-ILL-004",
@@ -148,7 +148,7 @@
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-04-衣礼变迁-E1候选.png",
     "public_path": null,
-    "notes": "独立原图，1774×887 px，2903219 bytes，Drive 原件已上传及回读验证。近代跨时期艺术意象，不是历史照片，具体服饰、场景及授权待审校；预定替换 modern-history.png，尚未接入网页。"
+    "notes": "独立原图，1774×887 px，2903219 bytes，Drive 原件已上传及回读验证。近代跨时期艺术意象，不是历史照片，具体服饰、场景及授权待审校；预定替换 modern-history.png，尚未接入网页。 网页候选副本：modern-history.webp（254418 bytes），已完成 WebP 转换及解码校验，存于私有 Drive 同目录 OpenHuaxia-V0.2-E1-WebP.zip；尚未替换线上资源。"
   },
   {
     "id": "OH-ILL-006",
@@ -171,7 +171,7 @@
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-05-新明文明-E1候选.png",
     "public_path": null,
-    "notes": "独立原图，1672×941 px，3423998 bytes，Drive 原件已上传及回读验证。依据已审定长期发展方向创作概念场景，不指代已发生事件，建筑、技术、衣冠及许可仍待审校；预定替换 new-ming.png，尚未接入网页。"
+    "notes": "独立原图，1672×941 px，3423998 bytes，Drive 原件已上传及回读验证。依据已审定长期发展方向创作概念场景，不指代已发生事件，建筑、技术、衣冠及许可仍待审校；预定替换 new-ming.png，尚未接入网页。 网页候选副本：new-ming.webp（474254 bytes），已完成 WebP 转换及解码校验，存于私有 Drive 同目录 OpenHuaxia-V0.2-E1-WebP.zip；尚未替换线上资源。"
   },
   {
     "id": "OH-ILL-007",
@@ -191,7 +191,7 @@
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-02-历代衣冠-E1候选.png",
     "public_path": null,
-    "notes": "独立原图，2172×724 px，3062711 bytes，Drive 原件已上传并回读确认。跨时期艺术演绎，无标题文字及朝代标牌；服饰形制、身份与年代对应关系待审校；预定替换 history.png，尚未接入网页。"
+    "notes": "独立原图，2172×724 px，3062711 bytes，Drive 原件已上传并回读确认。跨时期艺术演绎，无标题文字及朝代标牌；服饰形制、身份与年代对应关系待审校；预定替换 history.png，尚未接入网页。 网页候选副本：history.webp（254760 bytes），已完成 WebP 转换及解码校验，存于私有 Drive 同目录 OpenHuaxia-V0.2-E1-WebP.zip；尚未替换线上资源。"
   },
   {
     "id": "OH-ILL-008",
@@ -212,7 +212,7 @@
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-03-大明衣冠-E1候选.png",
     "public_path": null,
-    "notes": "独立原图，2172×724 px，3563121 bytes，Drive 原件已上传并回读确认。宫廷礼制艺术意象，非具体仪典复原；冠服、身份、礼仪场合、器物及授权待审校；预定替换 ming.png，尚未接入网页。"
+    "notes": "独立原图，2172×724 px，3563121 bytes，Drive 原件已上传并回读确认。宫廷礼制艺术意象，非具体仪典复原；冠服、身份、礼仪场合、器物及授权待审校；预定替换 ming.png，尚未接入网页。 网页候选副本：ming.webp（396266 bytes），已完成 WebP 转换及解码校验，存于私有 Drive 同目录 OpenHuaxia-V0.2-E1-WebP.zip；尚未替换线上资源。"
   },
   {
     "id": "OH-ILL-009",
@@ -232,7 +232,7 @@
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-07-礼乐器物-E1候选.png",
     "public_path": null,
-    "notes": "独立 PNG 原图 1448×1086 px，3427612 bytes，Drive 回读及 MD5 一致。长边低于建议1600px，适用于官网小幅器物配图候选，不做插值放大；器物形制、年代与授权待审校，非文物照片。尚未接入网页。"
+    "notes": "独立 PNG 原图 1448×1086 px，3427612 bytes，Drive 回读及 MD5 一致。长边低于建议1600px，适用于官网小幅器物配图候选，不做插值放大；器物形制、年代与授权待审校，非文物照片。尚未接入网页。 网页候选副本：instrument.webp（231656 bytes），已完成 WebP 转换及解码校验，存于私有 Drive 同目录 OpenHuaxia-V0.2-E1-WebP.zip；尚未替换线上资源。"
   },
   {
     "id": "OH-ILL-010",
@@ -252,6 +252,6 @@
     "ai_generated": true,
     "storage": "private Drive: OpenHuaxia · 华夏衣礼 / 官网设计 · V0.2 / WEB-08-文明尾声-E1候选.png",
     "public_path": null,
-    "notes": "独立 PNG 原图 2172×724 px，2970588 bytes，Drive 回读及 MD5 一致。古今城市与山水融合的愿景艺术意象，非真实地理或历史照片；授权和裁切待审校。尚未接入网页。"
+    "notes": "独立 PNG 原图 2172×724 px，2970588 bytes，Drive 回读及 MD5 一致。古今城市与山水融合的愿景艺术意象，非真实地理或历史照片；授权和裁切待审校。尚未接入网页。 网页候选副本：sunset.webp（309866 bytes），已完成 WebP 转换及解码校验，存于私有 Drive 同目录 OpenHuaxia-V0.2-E1-WebP.zip；尚未替换线上资源。"
   }
 ]
