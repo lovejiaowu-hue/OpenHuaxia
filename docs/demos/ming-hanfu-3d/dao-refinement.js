@@ -4,7 +4,7 @@ function makeFabric(renderer){
  const build=(a,srgb=false)=>{const t=new THREE.DataTexture(a,512,512,THREE.RGBAFormat);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.generateMipmaps=true;t.minFilter=THREE.LinearMipmapLinearFilter;t.magFilter=THREE.LinearFilter;t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());if(srgb)t.colorSpace=THREE.SRGBColorSpace;t.needsUpdate=true;return t};
  const maps=(pattern)=>{const d=textileData(512,pattern);return {map:build(d.albedo,true),roughnessMap:build(d.rough),normalMap:build(d.normal)}};
  const woven=maps(true),plain=maps(false),fabric=(name,color,rough,sheen,pattern=false,scale=.55)=>new THREE.MeshPhysicalMaterial({name,color,roughness:rough,metalness:0,side:THREE.DoubleSide,sheen,sheenColor:new THREE.Color(color).lerp(new THREE.Color(0xffffff),.29),sheenRoughness:.53,normalScale:new THREE.Vector2(scale,scale),... (pattern?woven:plain)});
- return {cloth:fabric('dao-silk-damask',0x365665,.94,.66,true,.62),trim:fabric('dao-silk-border',0x263f4c,1,.33),lining:fabric('dao-plain-lining',0xd1c2a2,1,.10,false,.36),cap:fabric('dao-cap',0x242724,1,.12,false,.36),capEdge:fabric('dao-cap-edge',0x393c36,1,.10,false,.36)};
+ return {cloth:fabric('dao-silk-damask',0x365665,.94,.66,true,.62),trim:fabric('dao-silk-border',0x263f4c,1,.33),lining:fabric('dao-plain-lining',0xd1c2a2,1,.10,false,.36),guard:fabric('dao-white-gauze-guard',0xece8da,.98,.12,false,.27),cap:fabric('dao-cap',0x242724,1,.12,false,.36),capEdge:fabric('dao-cap-edge',0x393c36,1,.10,false,.36)};
 }
 // Original OpenHuaxia BC.4-M male garment geometry. L1 artistic reconstruction.
 function buildDao(){
@@ -18,7 +18,9 @@ function buildDao(){
  function topY(a){return 1.46-.105*Math.pow(Math.max(0,Math.cos(a)),6)}
  for(const side of ['front','back']){
   grid('outer-robe-'+side,'cloth',82,84,(t,u)=>{const a0=angle(side,u,1.46),y=mix(.115,topY(a0),t);return body(y,angle(side,u,y))});
-  grid('outer-hem-'+side,'trim',5,84,(t,u)=>{const y=mix(.116,.142,t);return body(y,angle(side,u,y),.0022)});
+  grid('outer-hem-'+side,'trim',8,84,(t,u)=>{const y=mix(.115,.137,t);return body(y,angle(side,u,y),.0018*Math.sin(pi*t)+.0009*(1-t))});
+   grid('outer-hem-return-'+side,'cloth',5,84,(t,u)=>{const y=.115+.0035*t*t;return body(y,angle(side,u,y),mix(.0009,-.0027,t))},true);
+   grid('outer-hem-facing-'+side,'cloth',6,84,(t,u)=>{const y=mix(.1185,.133,t);return body(y,angle(side,u,y),-.0027)},true);
  }
  for(const s of [-1,1]){const label=s<0?'left':'right';
   grid('inner-flap-'+label,'lining',50,30,(t,u)=>{const y=mix(.143,.88,t),a=s*pi/2+(u-.5)*.56;return body(y,a,-.021)});
@@ -28,9 +30,9 @@ function buildDao(){
  function ribbon(name,mat,points,width,off){grid(name,mat,(points.length-1)*16,8,(t,u)=>{const f=t*(points.length-1),j=Math.min(points.length-2,Math.floor(f)),A=points[j],B=points[j+1],v=f-j,dx=B[0]-A[0],dy=B[1]-A[1],l=Math.hypot(dx,dy),w=(u-.5)*width;return front(mix(A[1],B[1],v)+w*dx/l,mix(A[0],B[0],v)-w*dy/l,off+.0015*Math.sin(pi*u))})}
  // Fill the neck opening with an independently modeled underlayer.
  grid('inner-lapel-underlayer','lining',25,42,(t,u)=>{const a=mix(-1.2,1.2,u),y=mix(1.285,1.462-.008*Math.cos(a),t);return body(y,a,-.014)});
- ribbon('inner-lapel','lining',[[-.073,1.443],[-.045,1.395],[.034,1.321],[.091,1.274]],.031,.009);
+ ribbon('inner-lapel','guard',[[-.073,1.443],[-.045,1.395],[.034,1.321],[.091,1.274]],.031,.009);
  ribbon('outer-lapel','trim',[[.077,1.447],[.047,1.397],[-.018,1.336],[-.084,1.282],[-.155,1.209],[-.201,1.127]],.042,.018);
- ribbon('outer-lapel-binding','lining',[[.065,1.447],[.035,1.397],[-.030,1.336],[-.096,1.282],[-.167,1.209],[-.211,1.127]],.006,.020);
+ ribbon('outer-lapel-binding','guard',[[.065,1.447],[.035,1.397],[-.030,1.336],[-.096,1.282],[-.167,1.209],[-.211,1.127]],.010,.021);
  ribbon('closure-edge','trim',[[-.201,1.127],[-.201,1.04],[-.205,.94],[-.219,.83]],.010,.009);
  ribbon('waist-tie','trim',[[-.193,1.105],[-.158,1.087],[-.112,1.072]],.014,.023);
  grid('inner-lapel-back','trim',7,48,(t,u)=>{const a=mix(pi/2,3*pi/2,u),y=mix(1.425,1.461,t);return body(y,a,.003)});
@@ -39,7 +41,7 @@ function buildDao(){
   grid(n,'cloth',65,80,(t,u)=>sleeve(t,u,s),s<0);
   grid(n+'-cuff','trim',9,80,(t,u)=>sleeve(.916+.084*t,u,s,.003),s<0);
   grid(n+'-lining','lining',10,80,(t,u)=>sleeve(1-.15*t,u,s,-.009),s>0);
-  grid(n+'-opening','trim',4,80,(t,u)=>sleeve(1,u,s,mix(.003,-.009,t)),s<0);
+  grid(n+'-opening','trim',8,80,(t,u)=>sleeve(1-.010*Math.sin(pi*t),u,s,mix(.003,-.009,t)),s<0);
  }
  function cap(t,u,off=0){const a=u*TAU,p=.52,c=Math.cos(a),s=Math.sin(a),x=Math.sign(s)*Math.abs(s)**p,z=Math.sign(c)*Math.abs(c)**p,rx=mix(.100,.087,t)+.005*Math.sin(pi*t),rz=mix(.110,.090,t);return [(rx+off)*x,1.669+.105*t+.010*t*Math.cos(a*4),-.009+(rz+off)*z]}
  grid('square-cap','cap',22,96,(t,u)=>cap(t,u));grid('square-cap-band','capEdge',6,96,(t,u)=>cap(t*.16,u,.0025));
