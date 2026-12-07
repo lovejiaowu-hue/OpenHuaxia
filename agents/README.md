@@ -21,3 +21,7 @@
 ## 当前研发入口
 
 [V0.2-E 任务与验收](../design/website/V0.2-E-TASKS.md)。Agent 21 首领 E.1，Agent 41 按需提供资产，Agent 31 提供审校；Agent 11 负责阶段收口。角色可在同一对话切换，不必额外建立对话。
+
+
+## Agent 41 独立角色与当前资产专项（2026-12-07）
+[Agent 41 · 数字文化资产专家](AGENT-41.md) 从通用视觉角色细化为图片、数字人物、三维模型、材质及资产质量负责人。当前领取 [OH-3D-D.1 高写实道袍资产生产试验](../design/3d/HIGH-FIDELITY-ASSET-PILOT.md)。Agent 21 接收合格资产后负责 Three.js 集成，Agent 31 提供考据及选型支持；主理人负责最终验收。角色仍为按需 Chat 对话，无后台自动协同。
