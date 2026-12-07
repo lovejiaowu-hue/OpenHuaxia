@@ -141,3 +141,6 @@ WEB-07/08 已入库并回读验证 MD5，登记 OH-ILL-009/010；累计六张独
 
 
 - 2026-12-07：M01 男性道袍 V1.0 正侧背视觉定稿，3 PNG 已归档 Drive 并核验；索引见 assets/models/README.md 与 datasets/assets.json。男装范围依最新主理人要求为道袍、普通人常服、官网首页婚礼礼服；先定视觉后建模。本次不改线上模型。
+
+
+- 2026-12-07：M02 男性常服 V1.0 正侧背视觉定稿，1 WebP + 2 PNG 已归档 Drive 并核验；索引见 assets/models/README.md 与 datasets/assets.json。灰棕色正面为统一设计母版，下一套 M03 沿用官网首页婚礼礼服。此次不改线上模型。

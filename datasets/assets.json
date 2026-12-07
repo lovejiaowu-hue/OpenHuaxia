@@ -377,5 +377,68 @@
     "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M01 · 男性道袍 · V1.0 定稿 / OH-M01-03-道袍-背面.png",
     "public_path": null,
     "notes": "2026-12-07 主理人视觉定稿，1024×1536 PNG，2014578 bytes，Drive 原件上传及目录回读确认。AI 艺术参考而非精确测绘，史料审校及许可待核；draft 指文化发布状态，不影响视觉定稿。"
+  },
+  {
+    "id": "OH-M02-01",
+    "title": "男性常服 · 正面视觉定稿",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "assets/models/README.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M02 · 男性常服 · V1.0 定稿 / OH-M02-01-常服-正面.webp",
+    "public_path": null,
+    "notes": "2026-12-07 主理人视觉定稿，WEBP，84426 bytes，Drive 原件上传及目录回读确认。正面为统一建模基准；AI 艺术参考而非精确测绘，史料审校及许可待核；draft 指文化发布状态，不影响视觉定稿。"
+  },
+  {
+    "id": "OH-M02-02",
+    "title": "男性常服 · 侧面视觉定稿",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "assets/models/README.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M02 · 男性常服 · V1.0 定稿 / OH-M02-02-常服-侧面.png",
+    "public_path": null,
+    "notes": "2026-12-07 主理人视觉定稿，PNG，1958854 bytes，Drive 原件上传及目录回读确认。正面为统一建模基准；AI 艺术参考而非精确测绘，史料审校及许可待核；draft 指文化发布状态，不影响视觉定稿。"
+  },
+  {
+    "id": "OH-M02-03",
+    "title": "男性常服 · 背面视觉定稿",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "assets/models/README.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M02 · 男性常服 · V1.0 定稿 / OH-M02-03-常服-背面.png",
+    "public_path": null,
+    "notes": "2026-12-07 主理人视觉定稿，PNG，1800475 bytes，Drive 原件上传及目录回读确认。正面为统一建模基准；AI 艺术参考而非精确测绘，史料审校及许可待核；draft 指文化发布状态，不影响视觉定稿。"
   }
 ]
