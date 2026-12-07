@@ -1,11 +1,12 @@
 import * as THREE from 'three';
+import {referenceParts} from './dao-reference-fit.js?v=3.0-BC.6-M.4';
 import {bakedDelta} from './dao-baked-drape.js?v=3.0-BC.6-M.2';
 import {makeDrape,sleeveDrape,textileData,metricUV} from './dao-textile.js';
 function makeFabric(renderer){
  const build=(a,srgb=false)=>{const t=new THREE.DataTexture(a,512,512,THREE.RGBAFormat);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.generateMipmaps=true;t.minFilter=THREE.LinearMipmapLinearFilter;t.magFilter=THREE.LinearFilter;t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());if(srgb)t.colorSpace=THREE.SRGBColorSpace;t.needsUpdate=true;return t};
  const maps=(pattern)=>{const d=textileData(512,pattern);return {map:build(d.albedo,true),roughnessMap:build(d.rough),normalMap:build(d.normal)}};
  const woven=maps(true),plain=maps(false),fabric=(name,color,rough,sheen,pattern=false,scale=.55)=>new THREE.MeshPhysicalMaterial({name,color,roughness:rough,metalness:0,side:THREE.DoubleSide,sheen,sheenColor:new THREE.Color(color).lerp(new THREE.Color(0xffffff),.29),sheenRoughness:.53,normalScale:new THREE.Vector2(scale,scale),... (pattern?woven:plain)});
- return {cloth:fabric('dao-silk-damask',0x365665,.94,.66,true,.62),trim:fabric('dao-silk-border',0x263f4c,1,.33),lining:fabric('dao-plain-lining',0xd1c2a2,1,.10,false,.36),guard:fabric('dao-white-gauze-guard',0xece8da,.98,.12,false,.27),cap:fabric('dao-cap',0x242724,1,.12,false,.36),capEdge:fabric('dao-cap-edge',0x393c36,1,.10,false,.36)};
+ return {cloth:fabric('dao-silk-damask',0x28384f,.96,.46,true,.39),trim:fabric('dao-silk-border',0x1e2d43,1,.23),lining:fabric('dao-plain-lining',0xd8d0bd,1,.10,false,.36),guard:fabric('dao-white-gauze-guard',0xece8da,.98,.12,false,.27),cap:fabric('dao-cap',0x242724,1,.12,false,.36),capEdge:fabric('dao-cap-edge',0x393c36,1,.10,false,.36)};
 }
 // Original OpenHuaxia BC.4-M male garment geometry. L1 artistic reconstruction.
 function buildDao({baked=true, hangingSleeves=true}={}){
@@ -84,7 +85,7 @@ function buildDao({baked=true, hangingSleeves=true}={}){
  return parts;
 }
 function applyDao(model,renderer){
- const parts=buildDao(),old=[];model.traverse(m=>{if(!m.isMesh)return;if(m.name.startsWith('sleeve-')&&m.name.endsWith('-hand-anatomical')){return}if(/^(outer-robe|outer-hem|inner-flap|inner-lapel|outer-lapel|closure-edge|waist-tie|sleeve-|square-cap|cap-top)/.test(m.name))old.push(m)});for(const m of old)m.removeFromParent();
+ const parts=referenceParts(buildDao()),old=[];model.traverse(m=>{if(!m.isMesh)return;if(m.name.startsWith('sleeve-')&&m.name.endsWith('-hand-anatomical')){return}if(/^(outer-robe|outer-hem|inner-flap|inner-lapel|outer-lapel|closure-edge|waist-tie|sleeve-|square-cap|cap-top)/.test(m.name))old.push(m)});for(const m of old)m.removeFromParent();
  const mats=makeFabric(renderer);
  for(const a of parts){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(a.p,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(metricUV(a),2));g.setIndex(a.ix);g.computeVertexNormals();g.computeBoundingSphere();const m=new THREE.Mesh(g,mats[a.mat]);m.name=a.name;model.add(m)}
 }

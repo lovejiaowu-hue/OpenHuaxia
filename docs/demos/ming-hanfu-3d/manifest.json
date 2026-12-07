@@ -1,5 +1,5 @@
 {
-  "version": "3.0-BC.5-M",
+  "version": "3.0-BC.6-M.4",
   "status": "draft",
   "track": "RECONSTRUCTION",
   "level": "L1",
@@ -171,5 +171,39 @@
     "method": "boundary-connected neck, projected eyebrow ribbons, procedural skin tint/normal/roughness, cuff-aligned subdivided hands",
     "female": "unchanged BC.2",
     "historicalPortrait": false
+  },
+  "visualReference": {
+    "frozenSets": [
+      "M01",
+      "M02",
+      "M03"
+    ],
+    "assetIds": [
+      "OH-M01-01",
+      "OH-M01-02",
+      "OH-M01-03",
+      "OH-M02-01",
+      "OH-M02-02",
+      "OH-M02-03",
+      "OH-M03-00",
+      "OH-M03-01",
+      "OH-M03-02",
+      "OH-M03-03"
+    ],
+    "active": "M01",
+    "module": "dao-reference-fit.js",
+    "referenceFitting": "manual silhouette and bent-arm sleeve geometry; prior torso bake retained; not physically simulated sleeves",
+    "pending": [
+      "M02",
+      "M03"
+    ],
+    "stats": {
+      "parts": 38,
+      "triangles": 90204,
+      "degenerate": 0
+    },
+    "oldSleeveWidthM": 1.1167448061811736,
+    "newSleeveWidthM": 0.727330071659596,
+    "minSleeveYM": 0.6860504844723343
   }
 }
