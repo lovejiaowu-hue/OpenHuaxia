@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 const exhibit = new URL('../docs/demos/ming-hanfu-3d/', import.meta.url);
 const read = name => readFileSync(new URL(name, exhibit), 'utf8');
 const uri = source => 'data:text/javascript;base64,' + Buffer.from(source).toString('base64');
-const source=read('dao-refinement.js').replace("import * as THREE from 'three';",'') .replace("import {referenceParts} from './dao-reference-fit.js?v=3.0-BC.6-M.4';",'').replace("'./dao-textile.js'",JSON.stringify(uri(read('dao-textile.js')))).replace("'./dao-baked-drape.js?v=3.0-BC.6-M.2'",JSON.stringify(uri(read('dao-baked-drape.js'))));
+const source=read('dao-refinement.js').replace("import * as THREE from 'three';",'') .replace("import {referenceParts,referenceSleeve} from './dao-reference-fit.js?v=3.0-BC.6-M.4';",'').replace("import {contactParts} from './dao-sleeve-contact.js?v=3.0-BC.6-M.5';",'').replace("'./dao-textile.js'",JSON.stringify(uri(read('dao-textile.js')))).replace("'./dao-baked-drape.js?v=3.0-BC.6-M.2'",JSON.stringify(uri(read('dao-baked-drape.js'))));
 const {buildDao}=await import(uri(source));
 const m=buildDao(), rest=buildDao({baked:false}), byName=new Map(m.map(p=>[p.name,p]));
 assert.equal(byName.size,36);

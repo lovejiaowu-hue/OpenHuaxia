@@ -1,5 +1,5 @@
 {
-  "version": "3.0-BC.6-M.4",
+  "version": "3.0-BC.6-M.5",
   "status": "draft",
   "track": "RECONSTRUCTION",
   "level": "L1",
@@ -204,6 +204,30 @@
     },
     "oldSleeveWidthM": 1.1167448061811736,
     "newSleeveWidthM": 0.727330071659596,
-    "minSleeveYM": 0.6860504844723343
+    "minSleeveYM": 0.6860504844723343,
+    "sleeveContact": {
+      "module": "dao-sleeve-contact.js",
+      "examined": 7680,
+      "before": 540,
+      "after": 0,
+      "deepBefore": 377,
+      "deepAfter": 0,
+      "maxDisplacementM": 0.07295973649413226,
+      "iterations": 12,
+      "proxy": "fitted outer robe elliptical cross-sections; not triangle collision",
+      "parts": 38,
+      "vertices": 48206,
+      "triangles": 90204,
+      "degenerate": 0,
+      "rootDeltaM": 0,
+      "cuffShiftM": 0,
+      "periodicErrorM": 0,
+      "maxCuffRimGapM": 0.0063,
+      "maxAbsoluteSleeveXM": 0.37110368312922826,
+      "physicalSimulation": false,
+      "fullTriangleCollision": false,
+      "visualTest": "NOT_TESTED",
+      "scope": "M-01B partial candidate"
+    }
   }
 }

@@ -1,5 +1,6 @@
 import * as THREE from 'three';
-import {referenceParts} from './dao-reference-fit.js?v=3.0-BC.6-M.4';
+import {referenceParts,referenceSleeve} from './dao-reference-fit.js?v=3.0-BC.6-M.4';
+import {contactParts} from './dao-sleeve-contact.js?v=3.0-BC.6-M.5';
 import {bakedDelta} from './dao-baked-drape.js?v=3.0-BC.6-M.2';
 import {makeDrape,sleeveDrape,textileData,metricUV} from './dao-textile.js';
 function makeFabric(renderer){
@@ -85,7 +86,7 @@ function buildDao({baked=true, hangingSleeves=true}={}){
  return parts;
 }
 function applyDao(model,renderer){
- const parts=referenceParts(buildDao()),old=[];model.traverse(m=>{if(!m.isMesh)return;if(m.name.startsWith('sleeve-')&&m.name.endsWith('-hand-anatomical')){return}if(/^(outer-robe|outer-hem|inner-flap|inner-lapel|outer-lapel|closure-edge|waist-tie|sleeve-|square-cap|cap-top)/.test(m.name))old.push(m)});for(const m of old)m.removeFromParent();
+ const {parts,contact}=contactParts(referenceParts(buildDao()),referenceSleeve),old=[];model.userData.sleeveContact=contact.stats;model.traverse(m=>{if(!m.isMesh)return;if(m.name.startsWith('sleeve-')&&m.name.endsWith('-hand-anatomical')){return}if(/^(outer-robe|outer-hem|inner-flap|inner-lapel|outer-lapel|closure-edge|waist-tie|sleeve-|square-cap|cap-top)/.test(m.name))old.push(m)});for(const m of old)m.removeFromParent();
  const mats=makeFabric(renderer);
  for(const a of parts){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(a.p,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(metricUV(a),2));g.setIndex(a.ix);g.computeVertexNormals();g.computeBoundingSphere();const m=new THREE.Mesh(g,mats[a.mat]);m.name=a.name;model.add(m)}
 }
