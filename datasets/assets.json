@@ -314,5 +314,68 @@
     "version": "3.0-A",
     "storage": "GitHub: original procedural generator and GLB runtime assets; private Drive archival pending",
     "notes": "L1 工程样衣；道袍、立领袄裙；52个网格部件、115096三角面。高精度人体/服饰裁片/布料及史料复原待推进。Three.js r159 MIT 依赖单独保留许可。"
+  },
+  {
+    "id": "OH-M01-01",
+    "title": "男性道袍 · 正面视觉定稿",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "assets/models/README.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M01 · 男性道袍 · V1.0 定稿 / OH-M01-01-道袍-正面.png",
+    "public_path": null,
+    "notes": "2026-12-07 主理人视觉定稿，1024×1536 PNG，2138078 bytes，Drive 原件上传及目录回读确认。AI 艺术参考而非精确测绘，史料审校及许可待核；draft 指文化发布状态，不影响视觉定稿。"
+  },
+  {
+    "id": "OH-M01-02",
+    "title": "男性道袍 · 侧面视觉定稿",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "assets/models/README.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M01 · 男性道袍 · V1.0 定稿 / OH-M01-02-道袍-侧面.png",
+    "public_path": null,
+    "notes": "2026-12-07 主理人视觉定稿，1024×1536 PNG，1946596 bytes，Drive 原件上传及目录回读确认。AI 艺术参考而非精确测绘，史料审校及许可待核；draft 指文化发布状态，不影响视觉定稿。"
+  },
+  {
+    "id": "OH-M01-03",
+    "title": "男性道袍 · 背面视觉定稿",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "assets/models/README.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M01 · 男性道袍 · V1.0 定稿 / OH-M01-03-道袍-背面.png",
+    "public_path": null,
+    "notes": "2026-12-07 主理人视觉定稿，1024×1536 PNG，2014578 bytes，Drive 原件上传及目录回读确认。AI 艺术参考而非精确测绘，史料审校及许可待核；draft 指文化发布状态，不影响视觉定稿。"
   }
 ]
