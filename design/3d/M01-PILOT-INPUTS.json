@@ -1,0 +1,65 @@
+{
+  "task": "OH-3D-D.1",
+  "exhibit": "M01",
+  "status": "verified-inputs-no-generated-model",
+  "references": [
+    {
+      "id": "OH-M01-01",
+      "view": "front",
+      "driveId": "12I0ge-4BQO2lFdXGM7-XrjSXpVYWwlMB",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2138078,
+      "sha256": "c954dfbfb607e8715ce0bb81273a5174d7410ff3f3c07faaa641556318e8ab18"
+    },
+    {
+      "id": "OH-M01-02",
+      "view": "side-profile-facing-right-in-image",
+      "driveId": "1Pgt7KzN4rKyUH-mVVDN4z-quAduFBG4b",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1946596,
+      "sha256": "8a9f4d349cab5bbe9a08239af23a2873ae544707f37f2f835dc2777ea31a916f"
+    },
+    {
+      "id": "OH-M01-03",
+      "view": "back",
+      "driveId": "1wiAjNoz9y3sb0j3Mz1SBpcZMFbeg1u2b",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2014578,
+      "sha256": "373218737bdfbf2160d653d7aa30b06cd80286e52355ce45c3b702f3bc3c1c5e"
+    }
+  ],
+  "inputRule": "Original files only; no synthesized fourth view. Check each provider's side-view convention before submission.",
+  "legacy": {
+    "source": "docs/demos/ming-hanfu-3d/models/dao.glb",
+    "note": "base GLB only, not the runtime-refined exhibition",
+    "bytes": 1040852,
+    "meshes": 24,
+    "nodes": 24,
+    "primitives": 24,
+    "verticesByPrimitive": 23592,
+    "triangles": 43888,
+    "uvPrimitives": 24,
+    "normalPrimitives": 24,
+    "materials": 9,
+    "images": 0,
+    "textures": 0,
+    "channels": {
+      "baseColor": 0,
+      "metallicRoughness": 0,
+      "normal": 0,
+      "occlusion": 0
+    },
+    "externalResources": 0,
+    "extensionsRequired": [],
+    "warnings": [
+      "no base-color texture; inspect appearance",
+      "no normal texture; inspect appearance"
+    ]
+  },
+  "candidates": [],
+  "externalUpload": false,
+  "costIncurred": false
+}

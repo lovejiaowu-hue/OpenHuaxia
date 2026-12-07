@@ -36,3 +36,6 @@ OpenHuaxia 的按需激活 ChatGPT 对话角色，负责二维及三维数字文
 ## 激活指令
 
 激活 Agent 41 · 数字文化资产专家。读取 OpenHuaxia main 的 AGENTS.md、DECISIONS.md、STATUS.md、agents/AGENT-41.md、design/3d/HIGH-FIDELITY-ASSET-PILOT.md、design/3d/MALE-THREE-ATTIRES-ACCEPTANCE.md 与 assets/models/README.md。立即领取 OH-3D-D.1：以 M01 道袍三张冻结定稿为唯一输入，先确认专业三维生产工具、授权、成本及可执行环境，尽可能实际生成并比较模型，交付真实可旋转 GLB 与多视角实渲染证据。遇到外部上传、付费、GPU 或本地工具限制，报告可执行下一动作，不虚报生成或后台工作。不更改官网现有运行版；合格资产交 Agent 21 集成。
+
+
+当前执行记录：[D.1-A 初步核查](../design/3d/AGENT41-D1A-REPORT.md)。
