@@ -440,5 +440,93 @@
     "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M02 · 男性常服 · V1.0 定稿 / OH-M02-03-常服-背面.png",
     "public_path": null,
     "notes": "2026-12-07 主理人视觉定稿，PNG，1800475 bytes，Drive 原件上传及目录回读确认。正面为统一建模基准；AI 艺术参考而非精确测绘，史料审校及许可待核；draft 指文化发布状态，不影响视觉定稿。"
+  },
+  {
+    "id": "OH-M03-00",
+    "title": "男性婚礼礼服 · 三视图母版视觉定稿",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "OH-ILL-002",
+      "assets/models/README.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M03 · 男性婚礼礼服 · V1.0 定稿 / OH-M03-00-礼服-三视图母版.png",
+    "public_path": null,
+    "notes": "2026-12-07 主理人视觉定稿，PNG 1536×1024，2221295 bytes，Drive 上传及目录回读核验。三视图母版；历史纹样与身份权限及许可待审校；draft 指文化发布状态。"
+  },
+  {
+    "id": "OH-M03-01",
+    "title": "男性婚礼礼服 · 正面视觉定稿",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "OH-ILL-002",
+      "assets/models/README.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M03 · 男性婚礼礼服 · V1.0 定稿 / OH-M03-01-礼服-正面.png",
+    "public_path": null,
+    "notes": "2026-12-07 主理人视觉定稿，PNG 512×1024，721631 bytes，Drive 上传及目录回读核验。从三视图母版无损裁切；历史纹样与身份权限及许可待审校；draft 指文化发布状态。"
+  },
+  {
+    "id": "OH-M03-02",
+    "title": "男性婚礼礼服 · 侧面视觉定稿",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "OH-ILL-002",
+      "assets/models/README.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M03 · 男性婚礼礼服 · V1.0 定稿 / OH-M03-02-礼服-侧面.png",
+    "public_path": null,
+    "notes": "2026-12-07 主理人视觉定稿，PNG 512×1024，629026 bytes，Drive 上传及目录回读核验。从三视图母版无损裁切；历史纹样与身份权限及许可待审校；draft 指文化发布状态。"
+  },
+  {
+    "id": "OH-M03-03",
+    "title": "男性婚礼礼服 · 背面视觉定稿",
+    "kind": "illustration",
+    "chapter": "upper",
+    "track": [
+      "RECONSTRUCTION"
+    ],
+    "status": "draft",
+    "version": "1.0",
+    "source_refs": [
+      "OH-ILL-002",
+      "assets/models/README.md",
+      "design/3d/MING-HANFU-V3.0.md",
+      "research/dynasties/ming-hanfu.md"
+    ],
+    "license": "pending-review",
+    "ai_generated": true,
+    "storage": "Drive: 大明衣冠 · 三维建模设计资产 / M03 · 男性婚礼礼服 · V1.0 定稿 / OH-M03-03-礼服-背面.png",
+    "public_path": null,
+    "notes": "2026-12-07 主理人视觉定稿，PNG 512×1024，697288 bytes，Drive 上传及目录回读核验。从三视图母版无损裁切；历史纹样与身份权限及许可待审校；draft 指文化发布状态。"
   }
 ]

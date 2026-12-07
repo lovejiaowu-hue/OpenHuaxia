@@ -100,3 +100,16 @@
 
 ## 男装五类视觉资产范围（2026-12-07 主理人确认）
 M01 道袍、M02 普通人常服、M03 普通人婚礼礼服、M04 锦衣卫仪服、M05 官员官服。前两套已定稿；M03 继承官网首页 hero.webp 对应 Drive 原图 WEB-01-大明衣冠-首屏.png 的男性红色金纹礼服形象，提取全身多角度视觉候选，不替换首页原图；画面未展示的部分须作为艺术推演，金色龙形纹样及身份权限须历史审校，不得直接断言普通明代平民可穿戴。M04、M05 分别独立确定年代、身份、礼仪用途及纹样后生成参考图。各套先定稿再建模，原图归档 Drive，索引登记 GitHub。当前不改线上模型。
+
+
+## M03 · 男性婚礼礼服 V1.0 视觉定稿（2026-12-07）
+主理人认可三视图效果并要求拆分、归档。继承文化官网首页 hero.webp（OH-ILL-002）红色金纹新郎礼服视觉，三视图母版与从母版无损裁切的三张独立 PNG 已归档 Drive 并目录回读核验：[定稿目录](https://drive.google.com/drive/folders/1LiqSgWxJfMV_EZ9OCpZhiy5nbR6OaLHM)。不重新生图，不替换官网首页。
+
+| 资产编号 | 文件 | 像素 | 字节 | 原件 |
+|---|---|---|---:|---|
+| OH-M03-00 | OH-M03-00-礼服-三视图母版.png | 1536×1024 | 2221295 | [Drive 原件](https://drive.google.com/file/d/1VBMClm4zekULS9uPQ79OzLYhyu0aiBEe/view) |
+| OH-M03-01 | OH-M03-01-礼服-正面.png | 512×1024 | 721631 | [Drive 原件](https://drive.google.com/file/d/1lKGBVWjmEpBvY2a8LKpcxyZeH4SQ03Wq/view) |
+| OH-M03-02 | OH-M03-02-礼服-侧面.png | 512×1024 | 629026 | [Drive 原件](https://drive.google.com/file/d/15zOP9bUJIoJHamDtEiLra0homa9QBaPc/view) |
+| OH-M03-03 | OH-M03-03-礼服-背面.png | 512×1024 | 697288 | [Drive 原件](https://drive.google.com/file/d/10Ru5JjII_PqQiEfeZTFAdC3k2iKVZd53/view) |
+
+以原母版为视觉基准：朱红织锦、金色龙形及云海纹、白色内领、黑色展翅冠帽、金饰腰带、宽袖与布履。AI 辅助婚礼艺术设计，非历史服制认证；尤其龙形纹样、冠服及身份使用权限待 Agent 31 审校，不可断言明代普通人可穿着该整套纹样。三视图不等于精确裁片测绘。保留 M01、M02 定稿；下一套 M04 锦衣卫仪服，之后 M05 官员官服。此次只归档并登记，不修改线上模型。
