@@ -8,7 +8,7 @@ function makeFabric(renderer){
  return {cloth:fabric('dao-silk-damask',0x365665,.94,.66,true,.62),trim:fabric('dao-silk-border',0x263f4c,1,.33),lining:fabric('dao-plain-lining',0xd1c2a2,1,.10,false,.36),guard:fabric('dao-white-gauze-guard',0xece8da,.98,.12,false,.27),cap:fabric('dao-cap',0x242724,1,.12,false,.36),capEdge:fabric('dao-cap-edge',0x393c36,1,.10,false,.36)};
 }
 // Original OpenHuaxia BC.4-M male garment geometry. L1 artistic reconstruction.
-function buildDao({baked=true}={}){
+function buildDao({baked=true, hangingSleeves=true}={}){
  const pi=Math.PI,TAU=2*pi,clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t,parts=[];
  const drape=makeDrape();
  const rings=[[.115,.303,.182],[.27,.29,.177],[.55,.262,.163],[.78,.235,.151],[1.02,.207,.137],[1.19,.212,.139],[1.33,.235,.133],[1.40,.216,.109],[1.46,.093,.079]];
@@ -55,7 +55,22 @@ function buildDao({baked=true}={}){
  ribbon('closure-edge','trim',[[-.201,1.127],[-.201,1.04],[-.205,.94],[-.219,.83]],.010,.009);
  ribbon('waist-tie','trim',[[-.193,1.105],[-.158,1.087],[-.112,1.072]],.014,.023);
  grid('inner-lapel-back','trim',7,48,(t,u)=>{const a=mix(pi/2,3*pi/2,u),y=mix(1.425,1.461,t);return body(y,a,.003)});
- function sleeve(t,u,s,offset=0){const a=TAU*u,centerX=mix(.181,.401,t)+.063*Math.sin(pi*t),centerY=mix(1.347,.937,t)-.055*Math.sin(pi*t),dx=.220+.063*pi*Math.cos(pi*t),dy=-.410-.055*pi*Math.cos(pi*t),len=Math.hypot(dx,dy),nx=-dy/len,ny=dx/len,w=mix(.096,.127,t)+.110*Math.sin(pi*t)**1.25,z=mix(.108,.088,t)+.028*Math.sin(pi*t),fold=sleeveDrape(t,a)*(1-.58*(1-smooth(.04,.43,t)));return [s*(centerX+nx*(w+fold+offset)*Math.cos(a)),centerY+ny*(w+fold+offset)*Math.cos(a),(z+.55*fold+offset)*Math.sin(a)]}
+ function sleeve(t,u,s,offset=0){
+   const a=TAU*u, ca=Math.cos(a), sa=Math.sin(a), st=Math.sin(pi*t);
+   const cx=mix(.181,.401,t)+.063*st, cy=mix(1.347,.937,t)-.055*st;
+   const dx=.220+.063*pi*Math.cos(pi*t),dy=-.410-.055*pi*Math.cos(pi*t);
+   const len=Math.hypot(dx,dy),nx=-dy/len,ny=dx/len;
+   const w=mix(.096,.127,t)+.110*st**1.25,z=mix(.108,.088,t)+.028*st;
+   const fold=sleeveDrape(t,a)*(1-.58*(1-smooth(.04,.43,t)));
+   const rest=[cx+nx*(w+fold+offset)*ca,cy+ny*(w+fold+offset)*ca,(z+.55*fold+offset)*sa];
+   // A broad sleeve with its cloth hanging under the arm rather than filling a tube.
+   // Preserve the root and every point in the cuff/lining/hand contact band.
+   const amount=hangingSleeves?smooth(.04,.27,t)*(1-smooth(.64,.916,t)):0;
+   const upper=smooth(-.25,.75,ca), lower=1-upper;
+   const radial=w*(.90-.52*upper)+.009*Math.cos(3*a+2.3*t)*lower+fold*.72+offset;
+   const hanging=[cx-.033*st+nx*radial*ca,cy-.035*st*lower+ny*radial*ca,(z*(.75+.15*lower)+.42*fold+offset)*sa];
+   return [s*mix(rest[0],hanging[0],amount),mix(rest[1],hanging[1],amount),mix(rest[2],hanging[2],amount)];
+ }
  for(const s of [-1,1]){const n='sleeve-'+(s<0?'left':'right');
   grid(n,'cloth',65,80,(t,u)=>sleeve(t,u,s),s<0);
   grid(n+'-cuff','trim',9,80,(t,u)=>sleeve(.916+.084*t,u,s,.003),s<0);

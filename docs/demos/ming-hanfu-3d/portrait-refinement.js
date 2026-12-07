@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import {applyDao} from './dao-refinement.js?v=3.0-BC.6-M.2';
+import {applyDao} from './dao-refinement.js?v=3.0-BC.6-M.3';
 import {connectNeck,poseHand,applyMalePortrait,colorMaleHand} from './male-portrait.js?v=3.0-BC.5-M';
 import {subdivide,fitEyes,portraitTexture,anatomicalUV,makeEye} from './portrait-detail.js';
 // CC0-derived anatomy and original procedural fabric finish.

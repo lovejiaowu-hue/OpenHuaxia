@@ -66,3 +66,7 @@
 - 以现有前后衣身为预成形表面，按每片 33×29 点采样；上段两侧用 30 条缝合约束相连，保留低处侧衩，肩领固定。Blender 4.3.2 计算到第 42 帧，启用布料自碰撞及躯干、髋、腿代理体碰撞。1,914 个低分辨率采样点中，无点落入所定义代理体内；不等同于验过完整人体或无所有穿插。
 - 对物理位移做限幅与肩领平滑混合，再应用到高精度衣身、返折衣缘、内摆等几何；不在网页端运行求解器。袖口和手部保留原对合位置，肩袖仅平顺几何，护领由折线变为连续曲线。没有宣称完成真实平片制版、整袖和完整人体接触；仍是 L1，暗花仍为原创示意。
 - 复算：`node tools/sample-dao-drape.mjs > /tmp/dao-rest.json`，`blender -b -t 3 --python tools/bake-dao-drape.py -- /tmp/dao-rest.json /tmp/dao-baked.json`，`node tools/pack-dao-drape.mjs /tmp/dao-baked.json > docs/demos/ming-hanfu-3d/dao-baked-drape.js`，最后执行 `node tools/check-dao-drape.mjs`。网页使用已烘焙的小体积数据；无新增运行时依赖。
+
+### BC.6-M.3 道袍宽袖去鼓胀
+- 独立调整上臂外侧、前后深度和臂下布量，避免均匀圆管形成鼓包。保留袖根、闭合前的袖口形状和腕手位置；略收侧向深度，而非把宽袖做成窄袖。内衬与主布使用同一截面。
+- 可复验：`node tools/check-dao-sleeve.mjs`、`node tools/check-dao-drape.mjs`。本轮比较原袖与新袖相同姿态、正侧背实际 WebGL 画面；仍需真实穿着参考、袖部物理仿真与碰撞、iPhone 真机最终验收。保留第 M.2 轮衣身布料结果，未改女装。
