@@ -1,13 +1,13 @@
 import * as THREE from 'three';
-import { refineModel } from './portrait-refinement.js?v=3.0-BC.6-M.1';
+import { refineModel } from './portrait-refinement.js?v=3.0-BC.6-M.2';
 import { GLTFLoader } from './vendor/loaders/GLTFLoader.js';
 import { OrbitControls } from './vendor/controls/OrbitControls.js';
 const $=id=>document.getElementById(id);
 const data={
  dao:{name:'道袍',stage:'道袍 · 样衣 01',period:'明中晚期 · 男式便服参照',description:'男性专项精修：前后衣片、下垂宽袖、交领右衽、内收侧摆与方巾，蓝色暗花使用独立色彩、粗糙度及法线通道，纹样为原创设计示意。',evidence:'研究 M04 图12（O01）提供蓝色暗花纱袍与侧衩内摆线索；独立前后衣片形成侧衩，内摆位于衣身内；O01 文献记长130cm、通袖240cm，此版为穿着态设计参考，非实物裁片测绘。',metrics:'男性头颈 36,608 三角面 · 双手 26,208 三角面',parts:[
- ['outer-robe|outer-hem','衣身','前后衣片、开放侧衩及向内折返的下摆衣缘均可观察；现为参数化垂坠，非布料物理仿真。'],
+ ['outer-robe|outer-hem','衣身','前后衣片、开放侧衩及向内折返的下摆衣缘均可观察；衣身使用 Blender 离线布料烘焙的约束位移；袖和穿着形制仍是工程示意。'],
  ['sleeve-','宽袖','宽袖含肩部聚褶、袖身垂褶、袖口收束及实际环形厚度；共享变形保持内衬与袖口衔接。'],
- ['inner-lapel|outer-lapel|closure-edge|waist-tie','领襟','右衽叠襟与独立白纱护领。白纱为材质示意，纱孔、针脚及裁法尚无实物测绘。'],
+ ['inner-lapel|outer-lapel|closure-edge|waist-tie','领襟','右衽叠襟与独立白纱护领；领襟曲线连续过渡。白纱为材质示意，纱孔、针脚及裁法尚无实物测绘。'],
  ['inner-flap','内摆','两侧内摆位于外衣片内侧，侧衩由前后衣片形成，可分离查看。'],
  ['head-|hair-|neck','人物','CC0 解剖网格衍生的虚构男性；头颈连续网格、眉毛微几何、皮肤微纹理及手腕适配。非真人扫描。'],
  ['square-cap|cap-top','冠帽','方巾软角冠形、帽缘和四条接缝分层；非确定配套冠帽实物复原。'],
