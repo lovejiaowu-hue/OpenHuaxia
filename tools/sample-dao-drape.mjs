@@ -5,6 +5,7 @@ const exhibit = new URL('../docs/demos/ming-hanfu-3d/', import.meta.url);
 const read = name => readFileSync(new URL(name, exhibit), 'utf8');
 const uri = source => 'data:text/javascript;base64,' + Buffer.from(source).toString('base64');
 let source = read('dao-refinement.js').replace("import * as THREE from 'three';", '')
+ .replace("import {referenceParts} from './dao-reference-fit.js?v=3.0-BC.6-M.4';", '')
  .replace("'./dao-textile.js'", JSON.stringify(uri(read('dao-textile.js'))))
  .replace(/^import .*dao-baked-drape.*$/m, 'const bakedDelta=()=>[0,0,0];');
 const { buildDao } = await import(uri(source));
